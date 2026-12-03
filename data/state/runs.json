@@ -1,32 +1,5 @@
 [
  {
-  "started_at": "2026-11-24T12:48:09+00:00",
-  "finished_at": "2026-11-24T12:51:45+00:00",
-  "status": "partial",
-  "trigger": "workflow_dispatch",
-  "edition_id": "2026-11-24-1248",
-  "sources_ok": 62,
-  "sources_failed": 1,
-  "failed_sources": {
-   "hacker-news": "HTTP 419"
-  },
-  "new_articles": 98,
-  "highlights": 8,
-  "events": 158,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 0,
-   "translated": 9,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-11-24T13:56:47+00:00",
   "finished_at": "2026-11-24T14:02:53+00:00",
   "status": "partial",
@@ -1542,6 +1515,33 @@
    "calls": 0,
    "digested": 139,
    "translated": 10,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-03T20:19:48+00:00",
+  "finished_at": "2026-12-03T20:23:44+00:00",
+  "status": "partial",
+  "trigger": "workflow_dispatch",
+  "edition_id": "2026-12-03-2019",
+  "sources_ok": 64,
+  "sources_failed": 1,
+  "failed_sources": {
+   "nasa-news": "falhou após 3 tentativas: HTTP 429"
+  },
+  "new_articles": 175,
+  "highlights": 8,
+  "events": 204,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 144,
+   "translated": 1,
    "briefs": 0,
    "errors": [],
    "calls_today": 0
