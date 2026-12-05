@@ -1,32 +1,5 @@
 [
  {
-  "started_at": "2026-11-24T23:54:31+00:00",
-  "finished_at": "2026-11-24T23:57:47+00:00",
-  "status": "partial",
-  "trigger": "workflow_dispatch",
-  "edition_id": "2026-11-24-2354",
-  "sources_ok": 62,
-  "sources_failed": 1,
-  "failed_sources": {
-   "hacker-news": "HTTP 419"
-  },
-  "new_articles": 76,
-  "highlights": 8,
-  "events": 132,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 125,
-   "translated": 7,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-11-25T01:04:27+00:00",
   "finished_at": "2026-11-25T01:07:03+00:00",
   "status": "partial",
@@ -1527,6 +1500,31 @@
    "calls": 0,
    "digested": 143,
    "translated": 3,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-05T09:51:24+00:00",
+  "finished_at": "2026-12-05T09:57:33+00:00",
+  "status": "ok",
+  "trigger": "workflow_dispatch",
+  "edition_id": "2026-12-05-0951",
+  "sources_ok": 65,
+  "sources_failed": 0,
+  "failed_sources": {},
+  "new_articles": 116,
+  "highlights": 8,
+  "events": 210,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 144,
+   "translated": 0,
    "briefs": 0,
    "errors": [],
    "calls_today": 0
