@@ -25580,7 +25580,7 @@
    "excerpt_pt": null,
    "category": "economia",
    "subcategory": null,
-   "summary": null,
+   "summary": "O rei Charles III promove nesta sexta-feira uma recepção no Palácio de Buckingham com executivos de gigantes da tecnologia como Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft e Amazon. O encontro tem como objetivo lançar princípios conjuntos desenvolvidos para garantir que o desenvolvimento da inteligência artificial respeite a dignidade humana e beneficie a sociedade, buscando responsabilizar as empresas pelos riscos associados à tecnologia.\nA iniciativa ocorre após alertas emitidos por líderes do setor de IA sobre ameaças à cibersegurança e à criptografia de aplicativos, além de suceder reuniões anteriores promovidas pelo monarca britânico para discutir a necessidade de maior supervisão regulatória e desaceleração de modelos avançados de inteligência artificial diante dos crescentes riscos globais.",
    "why_it_matters": null,
    "key_points": [],
    "potential_impacts": [],
@@ -25594,7 +25594,13 @@
     "anthropic",
     "nvidia"
    ],
-   "keywords": [],
+   "keywords": [
+    "rei charles iii",
+    "inteligência artificial",
+    "big techs",
+    "palácio de buckingham",
+    "segurança cibernética"
+   ],
    "relevance_score": null,
    "novelty_score": null,
    "business_potential": null,
@@ -25605,8 +25611,8 @@
    "ai_model": null,
    "ai_processed_at": null,
    "ai_attempts": 0,
-   "digest_attempts": 0,
-   "digest_version": 0,
+   "digest_attempts": 1,
+   "digest_version": 2,
    "rich_attempts": 0,
    "source_priority": 5,
    "is_sample": false
