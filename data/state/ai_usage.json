@@ -4,5 +4,6 @@
  "quota_exhausted": false,
  "digest_calls": 12,
  "translation_calls": 2,
- "exhausted_models": []
+ "exhausted_models": [],
+ "fallback_chars": 4500
 }
