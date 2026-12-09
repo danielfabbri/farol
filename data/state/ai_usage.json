@@ -2,8 +2,8 @@
  "day": "2026-12-08",
  "calls": 0,
  "quota_exhausted": false,
- "digest_calls": 48,
- "translation_calls": 5,
+ "digest_calls": 60,
+ "translation_calls": 6,
  "exhausted_models": [],
  "fallback_chars": 4500
 }

@@ -1,30 +1,5 @@
 [
  {
-  "started_at": "2026-11-26T12:11:53+00:00",
-  "finished_at": "2026-11-26T12:17:25+00:00",
-  "status": "ok",
-  "trigger": "workflow_dispatch",
-  "edition_id": "2026-11-26-1211",
-  "sources_ok": 65,
-  "sources_failed": 0,
-  "failed_sources": {},
-  "new_articles": 120,
-  "highlights": 8,
-  "events": 214,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 136,
-   "translated": 1,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-11-26T14:33:44+00:00",
   "finished_at": "2026-11-26T14:38:45+00:00",
   "status": "ok",
@@ -1503,6 +1478,31 @@
    "calls": 0,
    "digested": 143,
    "translated": 9,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-09T00:49:04+00:00",
+  "finished_at": "2026-12-09T00:53:55+00:00",
+  "status": "ok",
+  "trigger": "schedule",
+  "edition_id": "2026-12-09-0049",
+  "sources_ok": 65,
+  "sources_failed": 0,
+  "failed_sources": {},
+  "new_articles": 198,
+  "highlights": 8,
+  "events": 168,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 143,
+   "translated": 6,
    "briefs": 0,
    "errors": [],
    "calls_today": 0
