@@ -1,8 +1,8 @@
 {
- "day": "2026-12-10",
+ "day": "2026-12-11",
  "calls": 0,
  "quota_exhausted": false,
- "digest_calls": 17,
- "translation_calls": 3,
+ "digest_calls": 12,
+ "translation_calls": 1,
  "exhausted_models": []
 }
