@@ -1,30 +1,5 @@
 [
  {
-  "started_at": "2026-11-29T01:23:55+00:00",
-  "finished_at": "2026-11-29T01:31:20+00:00",
-  "status": "ok",
-  "trigger": "schedule",
-  "edition_id": "2026-11-29-0123",
-  "sources_ok": 65,
-  "sources_failed": 0,
-  "failed_sources": {},
-  "new_articles": 126,
-  "highlights": 8,
-  "events": 185,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 143,
-   "translated": 1,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-11-29T10:33:06+00:00",
   "finished_at": "2026-11-29T10:39:16+00:00",
   "status": "ok",
@@ -1525,5 +1500,32 @@
    "calls_today": 0
   },
   "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-17T01:26:52+00:00",
+  "finished_at": "2026-12-17T01:35:13+00:00",
+  "status": "partial",
+  "trigger": "schedule",
+  "edition_id": "2026-12-17-0126",
+  "sources_ok": 64,
+  "sources_failed": 1,
+  "failed_sources": {
+   "moneytimes": "falhou após 3 tentativas: ReadTimeout"
+  },
+  "new_articles": 282,
+  "highlights": 8,
+  "events": 219,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 142,
+   "translated": 24,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 1
  }
 ]
