@@ -1,30 +1,5 @@
 [
  {
-  "started_at": "2026-11-29T20:39:08+00:00",
-  "finished_at": "2026-11-29T20:42:33+00:00",
-  "status": "ok",
-  "trigger": "schedule",
-  "edition_id": "2026-11-29-2039",
-  "sources_ok": 65,
-  "sources_failed": 0,
-  "failed_sources": {},
-  "new_articles": 112,
-  "highlights": 8,
-  "events": 210,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 142,
-   "translated": 0,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-11-30T03:30:01+00:00",
   "finished_at": "2026-11-30T03:36:47+00:00",
   "status": "partial",
@@ -1531,5 +1506,32 @@
    "calls_today": 0
   },
   "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-18T01:30:23+00:00",
+  "finished_at": "2026-12-18T01:34:49+00:00",
+  "status": "partial",
+  "trigger": "schedule",
+  "edition_id": "2026-12-18-0130",
+  "sources_ok": 64,
+  "sources_failed": 1,
+  "failed_sources": {
+   "the-robot-report": "HTTP 403"
+  },
+  "new_articles": 198,
+  "highlights": 8,
+  "events": 201,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 142,
+   "translated": 6,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 1
  }
 ]
