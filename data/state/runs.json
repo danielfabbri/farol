@@ -1,30 +1,5 @@
 [
  {
-  "started_at": "2026-12-03T19:01:23+00:00",
-  "finished_at": "2026-12-03T19:05:38+00:00",
-  "status": "ok",
-  "trigger": "workflow_dispatch",
-  "edition_id": "2026-12-03-1901",
-  "sources_ok": 65,
-  "sources_failed": 0,
-  "failed_sources": {},
-  "new_articles": 236,
-  "highlights": 8,
-  "events": 220,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 139,
-   "translated": 10,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-12-03T20:19:48+00:00",
   "finished_at": "2026-12-03T20:23:44+00:00",
   "status": "partial",
@@ -1533,6 +1508,34 @@
    "calls": 0,
    "digested": 144,
    "translated": 0,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-19T23:08:18+00:00",
+  "finished_at": "2026-12-19T23:14:46+00:00",
+  "status": "partial",
+  "trigger": "schedule",
+  "edition_id": "2026-12-19-2308",
+  "sources_ok": 63,
+  "sources_failed": 2,
+  "failed_sources": {
+   "microsoft-source-ai": "TooManyRedirects",
+   "camara-noticias": "falhou após 3 tentativas: ConnectTimeout"
+  },
+  "new_articles": 125,
+  "highlights": 8,
+  "events": 204,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 144,
+   "translated": 1,
    "briefs": 0,
    "errors": [],
    "calls_today": 0
