@@ -1,32 +1,5 @@
 [
  {
-  "started_at": "2026-12-02T10:37:15+00:00",
-  "finished_at": "2026-12-02T10:44:49+00:00",
-  "status": "partial",
-  "trigger": "workflow_dispatch",
-  "edition_id": "2026-12-02-1037",
-  "sources_ok": 64,
-  "sources_failed": 1,
-  "failed_sources": {
-   "veja": "HTTP 403"
-  },
-  "new_articles": 290,
-  "highlights": 8,
-  "events": 227,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 138,
-   "translated": 32,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-12-02T19:31:50+00:00",
   "finished_at": "2026-12-02T19:35:37+00:00",
   "status": "ok",
@@ -1538,5 +1511,30 @@
    "calls_today": 0
   },
   "retention_removed": 1
+ },
+ {
+  "started_at": "2026-12-19T07:59:49+00:00",
+  "finished_at": "2026-12-19T08:04:43+00:00",
+  "status": "ok",
+  "trigger": "schedule",
+  "edition_id": "2026-12-19-0759",
+  "sources_ok": 65,
+  "sources_failed": 0,
+  "failed_sources": {},
+  "new_articles": 90,
+  "highlights": 8,
+  "events": 189,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 144,
+   "translated": 0,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 0
  }
 ]
