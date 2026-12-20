@@ -1,32 +1,5 @@
 [
  {
-  "started_at": "2026-12-03T20:19:48+00:00",
-  "finished_at": "2026-12-03T20:23:44+00:00",
-  "status": "partial",
-  "trigger": "workflow_dispatch",
-  "edition_id": "2026-12-03-2019",
-  "sources_ok": 64,
-  "sources_failed": 1,
-  "failed_sources": {
-   "nasa-news": "falhou após 3 tentativas: HTTP 429"
-  },
-  "new_articles": 175,
-  "highlights": 8,
-  "events": 204,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 144,
-   "translated": 1,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-12-03T22:12:17+00:00",
   "finished_at": "2026-12-03T22:19:08+00:00",
   "status": "ok",
@@ -1541,5 +1514,32 @@
    "calls_today": 0
   },
   "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-20T05:12:10+00:00",
+  "finished_at": "2026-12-20T05:16:56+00:00",
+  "status": "partial",
+  "trigger": "schedule",
+  "edition_id": "2026-12-20-0512",
+  "sources_ok": 64,
+  "sources_failed": 1,
+  "failed_sources": {
+   "microsoft-source-ai": "TooManyRedirects"
+  },
+  "new_articles": 83,
+  "highlights": 8,
+  "events": 207,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 141,
+   "translated": 1,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 1
  }
 ]
