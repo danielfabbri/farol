@@ -1,30 +1,5 @@
 [
  {
-  "started_at": "2026-12-04T08:57:11+00:00",
-  "finished_at": "2026-12-04T09:01:21+00:00",
-  "status": "ok",
-  "trigger": "schedule",
-  "edition_id": "2026-12-04-0857",
-  "sources_ok": 65,
-  "sources_failed": 0,
-  "failed_sources": {},
-  "new_articles": 231,
-  "highlights": 8,
-  "events": 214,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 144,
-   "translated": 10,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-12-04T11:54:49+00:00",
   "finished_at": "2026-12-04T11:59:11+00:00",
   "status": "ok",
@@ -1538,6 +1513,33 @@
    "calls": 0,
    "digested": 144,
    "translated": 2,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-20T20:08:32+00:00",
+  "finished_at": "2026-12-20T20:12:14+00:00",
+  "status": "partial",
+  "trigger": "schedule",
+  "edition_id": "2026-12-20-2008",
+  "sources_ok": 64,
+  "sources_failed": 1,
+  "failed_sources": {
+   "microsoft-source-ai": "TooManyRedirects"
+  },
+  "new_articles": 174,
+  "highlights": 8,
+  "events": 220,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 143,
+   "translated": 3,
    "briefs": 0,
    "errors": [],
    "calls_today": 0
