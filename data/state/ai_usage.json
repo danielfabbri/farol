@@ -2,7 +2,7 @@
  "day": "2026-12-20",
  "calls": 0,
  "quota_exhausted": false,
- "digest_calls": 36,
- "translation_calls": 3,
+ "digest_calls": 43,
+ "translation_calls": 4,
  "exhausted_models": []
 }

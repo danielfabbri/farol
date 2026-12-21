@@ -9069,7 +9069,7 @@
    "source_type": "press",
    "source_url": "https://www.dw.com/pt-br/eua-encaminham-venda-de-bilhões-de-dólares-em-armas-para-israel/a-80266890?maca=bra-rss-br-all-1030-rdf",
    "discussion_url": null,
-   "image_url": null,
+   "image_url": "https://static.dw.com/image/76510534_6.jpg",
    "image_checked": true,
    "published_at": "2026-12-19T17:22:00Z",
    "collected_at": "2026-12-19T18:36:42Z",
@@ -9078,7 +9078,7 @@
    "excerpt_pt": null,
    "category": "mundo",
    "subcategory": null,
-   "summary": "O governo de Washington acelerou o processo para concretizar a venda de quase US$ 7 bilhões em armamentos para Israel antes do encerramento da atual legislatura no Congresso norte-americano. A medida tem gerado atritos políticos com legisladores democratas, que classificam a iniciativa como prematura e apontam falta de transparência na condução do processo.",
+   "summary": "O governo dos Estados Unidos notificou o Congresso sobre 13 pacotes de vendas de armas totalizando cerca de 7,8 bilhões de dólares, com foco principal no fornecimento de armamentos ofensivos e equipamentos de defesa para Israel. Representantes do Departamento de Estado justificaram a medida como essencial para recompor os estoques militares israelenses e apoiar aliados estratégicos na região.\nA decisão gerou críticas de congressistas democratas, incluindo a senadora Jeanne Shaheen, que classificaram o envio de armas como prematuro diante da necessidade de cumprimento de acordos de paz e cessar-fogo no Oriente Médio. O pacote inclui mísseis interceptadores e dezenas de milhares de bombas de grande porte.",
    "why_it_matters": null,
    "key_points": [],
    "potential_impacts": [],
@@ -9087,11 +9087,11 @@
    "technologies": [],
    "tags": [],
    "keywords": [
-    "eua",
+    "estados unidos",
     "israel",
     "venda de armas",
-    "washington",
-    "congresso norte-americano"
+    "oriente médio",
+    "congresso americano"
    ],
    "relevance_score": null,
    "novelty_score": null,
@@ -9103,9 +9103,9 @@
    "ai_model": null,
    "ai_processed_at": null,
    "ai_attempts": 0,
-   "digest_attempts": 1,
-   "digest_version": 1,
-   "rich_attempts": 0,
+   "digest_attempts": 2,
+   "digest_version": 2,
+   "rich_attempts": 1,
    "source_priority": 4,
    "is_sample": false
   },
@@ -12100,7 +12100,7 @@
    "excerpt_pt": "Acompanhe as atualizações ao vivo enquanto a SpaceX tenta o seu voo de teste do Voo 16 do Starship com os primeiros pousos duplos.",
    "category": "espaco",
    "subcategory": null,
-   "summary": null,
+   "summary": "A SpaceX programou a realização do voo de teste número 16 da espaçonave Starship a partir da base em Starbase, Texas, após abortar uma tentativa anterior. O teste visa alcançar a primeira recuperação completa de um foguete orbital, com tentativas de pouso dos estágios Super Heavy e Ship, além da implantação de 24 satélites de internet Starlink.\nO veículo de lançamento de 124 metros de altura foi montado na plataforma utilizando os braços mecânicos da torre de lançamento. Conforme o planejamento da missão, o propulsor Super Heavy retornará à base minutos após o lançamento, enquanto a nave Ship permanecerá em órbita por mais de vinte horas.",
    "why_it_matters": null,
    "key_points": [],
    "potential_impacts": [],
@@ -12110,7 +12110,13 @@
    "tags": [
     "products"
    ],
-   "keywords": [],
+   "keywords": [
+    "spacex",
+    "starship",
+    "foguete",
+    "starlink",
+    "elon musk"
+   ],
    "relevance_score": null,
    "novelty_score": null,
    "business_potential": null,
@@ -12121,8 +12127,8 @@
    "ai_model": null,
    "ai_processed_at": null,
    "ai_attempts": 0,
-   "digest_attempts": 0,
-   "digest_version": 0,
+   "digest_attempts": 1,
+   "digest_version": 2,
    "rich_attempts": 0,
    "source_priority": 3,
    "is_sample": false
