@@ -1,30 +1,5 @@
 [
  {
-  "started_at": "2026-12-04T20:36:15+00:00",
-  "finished_at": "2026-12-04T20:42:16+00:00",
-  "status": "ok",
-  "trigger": "workflow_dispatch",
-  "edition_id": "2026-12-04-2036",
-  "sources_ok": 65,
-  "sources_failed": 0,
-  "failed_sources": {},
-  "new_articles": 184,
-  "highlights": 8,
-  "events": 199,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 141,
-   "translated": 2,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-12-04T22:57:37+00:00",
   "finished_at": "2026-12-04T23:03:03+00:00",
   "status": "ok",
@@ -1550,5 +1525,32 @@
    "calls_today": 0
   },
   "retention_removed": 1
+ },
+ {
+  "started_at": "2026-12-21T17:57:47+00:00",
+  "finished_at": "2026-12-21T18:07:54+00:00",
+  "status": "partial",
+  "trigger": "schedule",
+  "edition_id": "2026-12-21-1757",
+  "sources_ok": 64,
+  "sources_failed": 1,
+  "failed_sources": {
+   "microsoft-source-ai": "TooManyRedirects"
+  },
+  "new_articles": 274,
+  "highlights": 8,
+  "events": 204,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 144,
+   "translated": 21,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 0
  }
 ]
