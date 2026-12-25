@@ -1,30 +1,5 @@
 [
  {
-  "started_at": "2026-12-08T12:10:15+00:00",
-  "finished_at": "2026-12-08T12:15:55+00:00",
-  "status": "ok",
-  "trigger": "workflow_dispatch",
-  "edition_id": "2026-12-08-1210",
-  "sources_ok": 65,
-  "sources_failed": 0,
-  "failed_sources": {},
-  "new_articles": 260,
-  "highlights": 8,
-  "events": 218,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 144,
-   "translated": 12,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-12-08T13:22:09+00:00",
   "finished_at": "2026-12-08T13:25:16+00:00",
   "status": "partial",
@@ -1581,6 +1556,34 @@
    "calls": 0,
    "digested": 144,
    "translated": 2,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-25T21:21:26+00:00",
+  "finished_at": "2026-12-25T21:25:03+00:00",
+  "status": "partial",
+  "trigger": "schedule",
+  "edition_id": "2026-12-25-2121",
+  "sources_ok": 63,
+  "sources_failed": 2,
+  "failed_sources": {
+   "the-robot-report": "HTTP 403",
+   "tecmundo": "falhou após 3 tentativas: SSLError"
+  },
+  "new_articles": 152,
+  "highlights": 8,
+  "events": 198,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 144,
+   "translated": 1,
    "briefs": 0,
    "errors": [],
    "calls_today": 0
