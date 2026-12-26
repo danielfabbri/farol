@@ -1,32 +1,5 @@
 [
  {
-  "started_at": "2026-12-08T13:22:09+00:00",
-  "finished_at": "2026-12-08T13:25:16+00:00",
-  "status": "partial",
-  "trigger": "schedule",
-  "edition_id": "2026-12-08-1322",
-  "sources_ok": 64,
-  "sources_failed": 1,
-  "failed_sources": {
-   "space-com": "feed inválido: SAXParseException"
-  },
-  "new_articles": 171,
-  "highlights": 8,
-  "events": 205,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 0,
-   "translated": 6,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-12-08T16:29:46+00:00",
   "finished_at": "2026-12-08T16:35:02+00:00",
   "status": "ok",
@@ -1589,5 +1562,33 @@
    "calls_today": 0
   },
   "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-26T02:23:27+00:00",
+  "finished_at": "2026-12-26T02:26:50+00:00",
+  "status": "partial",
+  "trigger": "schedule",
+  "edition_id": "2026-12-26-0223",
+  "sources_ok": 63,
+  "sources_failed": 2,
+  "failed_sources": {
+   "the-robot-report": "HTTP 403",
+   "tecmundo": "falhou após 3 tentativas: SSLError"
+  },
+  "new_articles": 105,
+  "highlights": 8,
+  "events": 185,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 144,
+   "translated": 0,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 1
  }
 ]
