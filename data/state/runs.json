@@ -1,30 +1,5 @@
 [
  {
-  "started_at": "2026-12-09T14:58:54+00:00",
-  "finished_at": "2026-12-09T15:06:04+00:00",
-  "status": "ok",
-  "trigger": "schedule",
-  "edition_id": "2026-12-09-1458",
-  "sources_ok": 65,
-  "sources_failed": 0,
-  "failed_sources": {},
-  "new_articles": 283,
-  "highlights": 8,
-  "events": 171,
-  "ai": {
-   "state": "idle",
-   "processed": 0,
-   "failed": 0,
-   "calls": 0,
-   "digested": 144,
-   "translated": 12,
-   "briefs": 0,
-   "errors": [],
-   "calls_today": 0
-  },
-  "retention_removed": 0
- },
- {
   "started_at": "2026-12-10T06:17:41+00:00",
   "finished_at": "2026-12-10T06:22:39+00:00",
   "status": "ok",
@@ -1594,6 +1569,34 @@
   "new_articles": 176,
   "highlights": 8,
   "events": 180,
+  "ai": {
+   "state": "idle",
+   "processed": 0,
+   "failed": 0,
+   "calls": 0,
+   "digested": 144,
+   "translated": 1,
+   "briefs": 0,
+   "errors": [],
+   "calls_today": 0
+  },
+  "retention_removed": 0
+ },
+ {
+  "started_at": "2026-12-27T20:43:46+00:00",
+  "finished_at": "2026-12-27T20:47:13+00:00",
+  "status": "partial",
+  "trigger": "schedule",
+  "edition_id": "2026-12-27-2043",
+  "sources_ok": 63,
+  "sources_failed": 2,
+  "failed_sources": {
+   "the-robot-report": "HTTP 403",
+   "tecmundo": "falhou após 3 tentativas: SSLError"
+  },
+  "new_articles": 150,
+  "highlights": 8,
+  "events": 169,
   "ai": {
    "state": "idle",
    "processed": 0,
