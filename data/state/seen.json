@@ -1,3319 +1,4 @@
 {
- "b548f4decc9ac0ce": {
-  "s": "g1-politica",
-  "t": "191 26 agressores aumentou domestica janeiro junho mil monitoramento primeiro semestre tornozeleira usaram violencia",
-  "d": "2026-11-30"
- },
- "f34b030d1f9c3af9": {
-  "s": "g1-politica",
-  "t": "2027 ajuste bilhoes crescer devem emendas fiscal fora parlamentares",
-  "d": "2026-11-30"
- },
- "2f3892180cee701c": {
-  "s": "g1-politica",
-  "t": "base cancela fara governo lula parte pl reuniao valdemar",
-  "d": "2026-11-30"
- },
- "565dba49c7f3b00c": {
-  "s": "folha-poder",
-  "t": "congresso discursos ensaia flexibilizar imunidade parlamentar poe protecao stf xeque",
-  "d": "2026-11-30"
- },
- "fa622731a383fc3a": {
-  "s": "folha-poder",
-  "t": "77 anos ceara chega desculpas familia jornalista morto pedido perseguicao",
-  "d": "2026-11-30"
- },
- "543f4c153b71fa1b": {
-  "s": "folha-poder",
-  "t": "advogado apuracao bancou bolsonaro casa cedeu festa flavio parte segundo turno",
-  "d": "2026-11-30"
- },
- "651732cf3965773f": {
-  "s": "folha-poder",
-  "t": "deputado eunicio lula ministro morre oliveira presidiu senado",
-  "d": "2026-11-30"
- },
- "3bda23e70d7b493f": {
-  "s": "folha-poder",
-  "t": "alas bancada camara comando dois esquerda lideres moderado pt tera",
-  "d": "2026-11-30"
- },
- "b97b1b3128313c34": {
-  "s": "folha-poder",
-  "t": "disputas divergencias enfrenta estados federacao internas psb-pdt",
-  "d": "2026-11-30"
- },
- "949b2773b7ce666a": {
-  "s": "poder360",
-  "t": "alta amapa cirurgia depois goes hospitalar recebe waldez",
-  "d": "2026-11-30"
- },
- "ae62299db0d19d64": {
-  "s": "poder360",
-  "t": "derrota espanha janones lamenta sanchez",
-  "d": "2026-11-30"
- },
- "bbb3b70197a83d85": {
-  "s": "poder360",
-  "t": "eunicio lamentam morte oliveira politicos",
-  "d": "2026-11-30"
- },
- "875c88718cec3257": {
-  "s": "poder360",
-  "t": "comemoram derrota espanha milei sanchez trump",
-  "d": "2026-11-30"
- },
- "b1b4aee75d76886b": {
-  "s": "poder360",
-  "t": "74 anos eunicio morre oliveira",
-  "d": "2026-11-30"
- },
- "a34e10e054391c8d": {
-  "s": "poder360",
-  "t": "bolsonaro dieta internado mas pastosa progrediu segue",
-  "d": "2026-11-30"
- },
- "9f871fb9efe916fe": {
-  "s": "poder360",
-  "t": "certo derrota esta historia lado reconhece sanchez",
-  "d": "2026-11-30"
- },
- "db63865575f8d9d1": {
-  "s": "poder360",
-  "t": "cancela costa encontro havia lula marcado neto valdemar",
-  "d": "2026-11-30"
- },
- "cdfcab12ea7809c8": {
-  "s": "g1-economia",
-  "t": "27 concurso ibge inscricoes mil nesta prorrogacao segunda terminam vagas",
-  "d": "2026-11-30"
- },
- "66325de21f3bd49b": {
-  "s": "g1-economia",
-  "t": "13o 1a nesta ou parcela prazo receber salario segunda-feira termina unica",
-  "d": "2026-11-30"
- },
- "d4238dfe7d9acef2": {
-  "s": "folha-mercado",
-  "t": "boa carteira cdi considerada precisa superar",
-  "d": "2026-11-30"
- },
- "2e632dc5bc312948": {
-  "s": "folha-mercado",
-  "t": "fiscal pacto pela sustentabilidade",
-  "d": "2026-11-30"
- },
- "5702ac7fa82ff8b4": {
-  "s": "folha-mercado",
-  "t": "enfrenta fazenda fiscais incertezas indicacao real trabuco volatilidade",
-  "d": "2026-11-30"
- },
- "c53798ee04972a3e": {
-  "s": "folha-mercado",
-  "t": "brasilia chega privilegio trabuco",
-  "d": "2026-11-30"
- },
- "bda6155fefc39c3c": {
-  "s": "folha-mercado",
-  "t": "custos estudo eua geram imigrantes mostra muito receita",
-  "d": "2026-11-30"
- },
- "5c55a075b07404b7": {
-  "s": "folha-mercado",
-  "t": "bi black cyber deve friday girar monday online pesquisa vendas xepa",
-  "d": "2026-11-30"
- },
- "a427e280fb0d8756": {
-  "s": "folha-mercado",
-  "t": "240 bc bi creditos despeja dificulta inflacao juros limita lula queda reeleicao",
-  "d": "2026-11-30"
- },
- "bc3e03c73ed75cb3": {
-  "s": "folha-mercado",
-  "t": "13o altos amortizar casa financiamento investir juros ou pena quando usar vale",
-  "d": "2026-11-30"
- },
- "58eab98a013a2ede": {
-  "s": "infomoney",
-  "t": "alto brasil central custo enfrentar juro reduzir trabuco",
-  "d": "2026-11-30"
- },
- "69881c6ea64770c9": {
-  "s": "infomoney",
-  "t": "derrota eleicoes espanha isso noticia otima sanchez trump",
-  "d": "2026-11-30"
- },
- "528a27330565d081": {
-  "s": "infomoney",
-  "t": "2026 black eua friday mastercard sobem varejo vendas",
-  "d": "2026-11-30"
- },
- "a58f2ac3ea402149": {
-  "s": "infomoney",
-  "t": "20 anuncia aquisicao bi capital chega gestao investimentos sob valor ville",
-  "d": "2026-11-30"
- },
- "50193e0c94780e4f": {
-  "s": "infomoney",
-  "t": "hospitalizado leite mal milton passa presidio prisao retorna",
-  "d": "2026-11-30"
- },
- "9bf9b660b9662ea8": {
-  "s": "infomoney",
-  "t": "corte fachin inadequado indique lula nomes presidente stf",
-  "d": "2026-11-30"
- },
- "be0e43f782d7bb85": {
-  "s": "infomoney",
-  "t": "absoluta direita eleicoes encerra era espanha maioria pais sanchez",
-  "d": "2026-11-30"
- },
- "6f0fd3f533d2b31a": {
-  "s": "infomoney",
-  "t": "dar direito duvida lula mercado rogerio spx xavier",
-  "d": "2026-11-30"
- },
- "495c14ee43bf611a": {
-  "s": "agenciabrasil-internacional",
-  "t": "direita eleicoes espanhola extrema-direita governar vence",
-  "d": "2026-11-30"
- },
- "f6be3c839d3e18df": {
-  "s": "g1-mundo",
-  "t": "alberto direita espanha feijoo moderado nunez paradoxo politico precisa primeiro-ministro radical virar",
-  "d": "2026-11-30"
- },
- "004216d139d1e6cb": {
-  "s": "g1-mundo",
-  "t": "alberto assumir centro-direita espanha feijoo governo lider nunez quem",
-  "d": "2026-11-30"
- },
- "d8773602286114a9": {
-  "s": "g1-mundo",
-  "t": "alianca desde direita espanha extrema franco governo levar pela pp primeira vence vez vox",
-  "d": "2026-11-30"
- },
- "d86c8399e459df7f": {
-  "s": "folha-mundo",
-  "t": "guerra mulher rosto",
-  "d": "2026-11-30"
- },
- "55b5cc08aa970477": {
-  "s": "folha-mundo",
-  "t": "eleicao espanha feijoo macron milei parabenizam partido popular trump vitoria",
-  "d": "2026-11-30"
- },
- "c03674daecee49f5": {
-  "s": "folha-mundo",
-  "t": "aproxima autoritario coloriu democracia espanha fantasma poder",
-  "d": "2026-11-30"
- },
- "4652278f8e90180e": {
-  "s": "folha-mundo",
-  "t": "30 anos comparecimento encaminha espanha maior ter urnas",
-  "d": "2026-11-30"
- },
- "4ec8cba01f10b6e3": {
-  "s": "bbc-brasil",
-  "t": "alberto direita feijoo moderado nunez paradoxo politico precisa primeiro-ministro radical virar",
-  "d": "2026-11-30"
- },
- "8a920fef4fff37e4": {
-  "s": "agenciabrasil-geral",
-  "t": "alcantara foguete lancado maranhao sucesso sul-coreano",
-  "d": "2026-11-30"
- },
- "8964178e773b64c9": {
-  "s": "folha-cotidiano",
-  "t": "11-coral afeta bras curto-circuito fuga linha mostram passageiros sp videos",
-  "d": "2026-11-30"
- },
- "60e7dd75a350a2fe": {
-  "s": "techcrunch-ai",
-  "t": "bandages body closer contact getting human lenses smart tech",
-  "d": "2026-11-30"
- },
- "4193f290e6724293": {
-  "s": "techcrunch-ai",
-  "t": "ai dates don record secretly use whatever",
-  "d": "2026-11-30"
- },
- "4daa81b12458e701": {
-  "s": "estadao-politica",
-  "t": "deputado eunicio ex-presidente federal morre oliveira senado",
-  "d": "2026-11-30"
- },
- "3a79d2dc21aea783": {
-  "s": "estadao-politica",
-  "t": "alegando cancela deliberada distorcao encontro lula pl presidente proposito reuniao",
-  "d": "2026-11-30"
- },
- "98bdd3adb4a1cd47": {
-  "s": "estadao-politica",
-  "t": "adotadas devem forem maioridade mesmo penal politicas populares ruins sempre",
-  "d": "2026-11-30"
- },
- "bf8a552dbe89fb49": {
-  "s": "cnn-brasil",
-  "t": "cyber escolher ideal monday notebook tipo uso",
-  "d": "2026-11-30"
- },
- "1663c3acfd80c9bb": {
-  "s": "cnn-brasil",
-  "t": "antes celular comprar considerar cyber monday novo",
-  "d": "2026-11-30"
- },
- "c2aa1cc572310e0f": {
-  "s": "cnn-brasil",
-  "t": "comprar cyber desconto eletronicos monday onde",
-  "d": "2026-11-30"
- },
- "09b9342d95ff498e": {
-  "s": "cnn-brasil",
-  "t": "alberto direita espanha feijoo governar lider nunez quem",
-  "d": "2026-11-30"
- },
- "f434e910581280c8": {
-  "s": "cnn-brasil",
-  "t": "alianca depende eleicoes espanha mas pp ultradireita vence",
-  "d": "2026-11-30"
- },
- "1fa27d31882277d6": {
-  "s": "cnn-brasil",
-  "t": "deputado eunicio ex-presidente federal morre oliveira senado",
-  "d": "2026-11-30"
- },
- "4b9bf66437eaaf36": {
-  "s": "cnn-brasil",
-  "t": "andam bras estacao fogo mostra passageiros trem trilhos",
-  "d": "2026-11-30"
- },
- "5c0d1f0f0f34e509": {
-  "s": "cnn-brasil",
-  "t": "eleicoes espanha noite pais reconhece reves sanchez triste",
-  "d": "2026-11-30"
- },
- "adebe382165821d7": {
-  "s": "cnn-brasil",
-  "t": "certeza lula oposicao pl seguira sostenes toda",
-  "d": "2026-11-30"
- },
- "b4e0e8432102d94f": {
-  "s": "cnn-brasil",
-  "t": "celebra critica espanha pessimo resultados sanchez trabalho trump",
-  "d": "2026-11-30"
- },
- "c53911f1e0636997": {
-  "s": "cnn-brasil",
-  "t": "eleicoes espanha feijoo liga pp reconhece sanchez vitoria",
-  "d": "2026-11-30"
- },
- "5b10c10d1d6ba4d2": {
-  "s": "cnn-brasil",
-  "t": "172 casos decreta emergencia fumaca intoxicacao pa santarem",
-  "d": "2026-11-30"
- },
- "6e3b1781a0e92205": {
-  "s": "cnn-brasil",
-  "t": "fora haddad lula publica retrospectiva trajetoria",
-  "d": "2026-11-30"
- },
- "6206babb47b90997": {
-  "s": "cnn-brasil",
-  "t": "68 amazonia ano focos mil queimadas registra",
-  "d": "2026-11-30"
- },
- "5b583d385211de07": {
-  "s": "cnn-brasil",
-  "t": "alerta avenida caminhada paulista polio reforca vacinacao",
-  "d": "2026-11-30"
- },
- "db25b9fc5c13ac95": {
-  "s": "veja",
-  "t": "base cancela lula nega parte partido petista pl presidente reuniao seria",
-  "d": "2026-11-30"
- },
- "9e10d165723a8280": {
-  "s": "veja",
-  "t": "deixar deve direita eleicao espanha nacional poder sanchez socialista vence",
-  "d": "2026-11-30"
- },
- "bef10fea81a43e2e": {
-  "s": "veja",
-  "t": "boa cheio deles dentes estava integrante marinho mas parte perdeu rogerio stf supremo",
-  "d": "2026-11-30"
- },
- "1922153592cf0346": {
-  "s": "veja",
-  "t": "estao marcam parlamentares pes psol pt saideira",
-  "d": "2026-11-30"
- },
- "4f5555ff97041ee1": {
-  "s": "cartacapital",
-  "t": "derrota espanha noite nosso pais reconhece sanchez triste",
-  "d": "2026-11-30"
- },
- "cf02cac91bc2acfd": {
-  "s": "cartacapital",
-  "t": "conquistam direita espanhol extrema-direita maioria parlamento",
-  "d": "2026-11-30"
- },
- "cf7058e8b8784e3f": {
-  "s": "cartacapital",
-  "t": "172 casos decreta emergencia fumaca intoxicacao santarem",
-  "d": "2026-11-30"
- },
- "d74a974f9e571cad": {
-  "s": "exame",
-  "t": "eleicao espanholas ganhar gigantes neoenergia ou perder santander vivo",
-  "d": "2026-11-30"
- },
- "50ff93df3f03a8a8": {
-  "s": "exame",
-  "t": "brasil direita eleicoes espanha europeia muda uniao vence",
-  "d": "2026-11-30"
- },
- "7c77abeda2c898ac": {
-  "s": "exame",
-  "t": "durante eleicoes espanha felipe papel qual rei vi",
-  "d": "2026-11-30"
- },
- "21fb96f4e6b68c2f": {
-  "s": "rfi-brasil",
-  "t": "candidatura defende direita esquerda franca judoca nem presidencia riner teddy",
-  "d": "2026-11-30"
- },
- "33adc277f955aed3": {
-  "s": "dw-brasil",
-  "t": "decretar deve direita eleicao espanha fim governo pedro sanchez socialista vence",
-  "d": "2026-11-30"
- },
- "18c6b5e4ff947ae8": {
-  "s": "folha-ciencia",
-  "t": "alcantara foguete lancado ma sul-coreano teste",
-  "d": "2026-11-30"
- },
- "d6b36098c49e324f": {
-  "s": "folha-saude",
-  "t": "amor bilhetes chateada errada escreve estou ficar ia meu namorado",
-  "d": "2026-11-30"
- },
- "0f277216477b1b70": {
-  "s": "olhar-digital",
-  "t": "10 alpes cao-robo ia km percorrer suicos trilha usa",
-  "d": "2026-11-30"
- },
- "6daebfcb7168d865": {
-  "s": "olhar-digital",
-  "t": "900 anuncia autonomia byd eletrica km minivan whale",
-  "d": "2026-11-30"
- },
- "453145f158646c37": {
-  "s": "canaltech",
-  "t": "custaria hoje inflacao nissan pathfinder quanto",
-  "d": "2026-11-30"
- },
- "dbc734e8efa2565e": {
-  "s": "canaltech",
-  "t": "piores series tempos todos",
-  "d": "2026-11-30"
- },
- "f692d780f5d02022": {
-  "s": "canaltech",
-  "t": "depois editar instagram postado story",
-  "d": "2026-11-30"
- },
- "a69a1fff481f3582": {
-  "s": "canaltech",
-  "t": "acordos consoles estudios fabricantes funcionam marketing",
-  "d": "2026-11-30"
- },
- "45ab4a83399a84a0": {
-  "s": "canaltech",
-  "t": "46 aliexpress anc buds core derruba galaxy juros parcelamento preco",
-  "d": "2026-11-30"
- },
- "f44d3012d4bc2e06": {
-  "s": "canaltech",
-  "t": "brasileiro crime documentarios melhores series streaming true ver",
-  "d": "2026-11-30"
- },
- "bb44245f7f58ed95": {
-  "s": "the-verge",
-  "t": "before congress huang jensen scheduled testify week",
-  "d": "2026-11-30"
- },
- "ff996152710c3456": {
-  "s": "the-verge",
-  "t": "blast critic electro-punk lip theft thrilling world",
-  "d": "2026-11-30"
- },
- "6dbc35e3e4aa23de": {
-  "s": "the-verge",
-  "t": "50 cyber favorite lg monday off over percent some sony tcl tvs",
-  "d": "2026-11-30"
- },
- "1cb208dbb1381733": {
-  "s": "space-com",
-  "t": "aboard astronaut china earth historic pakistani returns space station stay tiangong",
-  "d": "2026-11-30"
- },
- "a41c4eb691b6a142": {
-  "s": "universe-today",
-  "t": "6.5b-solar-mass early-universe quasar telescope weighs",
-  "d": "2026-11-30"
- },
- "fdaec8f129e647d6": {
-  "s": "oglobo",
-  "t": "alckmin camilo casa civil deve governo lula nesta oficializar seguranca semana",
-  "d": "2026-11-30"
- },
- "ac763b68166fcdd4": {
-  "s": "oglobo",
-  "t": "abriu afasta aliados civil derrota guerra maga musk sou trump urnas",
-  "d": "2026-11-30"
- },
- "b47d72da446df964": {
-  "s": "oglobo",
-  "t": "dados fazenda ministerio prepara processo reune trabuco transicao",
-  "d": "2026-11-30"
- },
- "50582b93427dcb7b": {
-  "s": "oglobo",
-  "t": "13o calculadora depositada hoje mostra parcela primeira receber salario valor",
-  "d": "2026-11-30"
- },
- "80e0205513c717c3": {
-  "s": "oglobo",
-  "t": "alcance asfixiar ataques guerra ignora longo maquina moscou multiplica russia trump ucrania",
-  "d": "2026-11-30"
- },
- "fe2de7791819a484": {
-  "s": "oglobo",
-  "t": "comando congresso enfrentar eua huang jensen nvidia pressao volta",
-  "d": "2026-11-30"
- },
- "fc272158f9fd937f": {
-  "s": "oglobo",
-  "t": "deputado eunicio ex-presidente federal morre oliveira senado",
-  "d": "2026-11-30"
- },
- "686d7e228178399c": {
-  "s": "oglobo",
-  "t": "alberto derrotou direita espanha extrema feijoo governar nunez politico precisa previsivel quem sanchez",
-  "d": "2026-11-30"
- },
- "43a5ec68531138a2": {
-  "s": "oglobo",
-  "t": "comemoram derrota eleicao espanha europeus lideres milei parabenizam sanchez trump vencedores",
-  "d": "2026-11-30"
- },
- "c8b9ae44017feae8": {
-  "s": "oglobo",
-  "t": "alta boletim bolsonaro clinica medico melhora previsao segue",
-  "d": "2026-11-30"
- },
- "9625796ff2e4e55f": {
-  "s": "oglobo",
-  "t": "afirma base cancela conversa edinho governo lula nenhum parlamentar pl rebate sera valdemar",
-  "d": "2026-11-30"
- },
- "2b64f1acae17fa0a": {
-  "s": "oglobo",
-  "t": "analise espanha pedro perdeu sanchez",
-  "d": "2026-11-30"
- },
- "2c1f36462204ece6": {
-  "s": "valor",
-  "t": "ataques eua forcas ira nega spacex starlink tenha usado",
-  "d": "2026-11-30"
- },
- "7cbe5fbab82e0d49": {
-  "s": "valor",
-  "t": "74 anos deputado eunicio ex-presidente federal morre oliveira senado",
-  "d": "2026-11-30"
- },
- "6db5d3b17efc4dfd": {
-  "s": "valor",
-  "t": "alberto assumir centro-direita espanha feijoo governo lider nunez quem",
-  "d": "2026-11-30"
- },
- "e43fdb7082c66d6f": {
-  "s": "valor",
-  "t": "anistia cancela edinho envolvidos janeiro lula rejeitar reuniao valdemar",
-  "d": "2026-11-30"
- },
- "c7e928236c86c101": {
-  "s": "valor",
-  "t": "alta boa boletim bolsonaro clinica evolucao mas medico previsao segue",
-  "d": "2026-11-30"
- },
- "481d226752f61ef7": {
-  "s": "valor",
-  "t": "agita corrida franca ft outsider presidencial",
-  "d": "2026-11-30"
- },
- "1ff2806c56ddd109": {
-  "s": "valor",
-  "t": "agenda brasil dados destaques emprego eua mercados pib semana",
-  "d": "2026-11-30"
- },
- "d92d564dd638ac22": {
-  "s": "valor",
-  "t": "2026 ainda contratos exige fornecedores precos reforma revisao tributaria",
-  "d": "2026-11-30"
- },
- "36f85b0f8d58d420": {
-  "s": "valor",
-  "t": "condenar israel legislativa morte mudanca palestino pena primeiro processo tenta",
-  "d": "2026-11-30"
- },
- "2f93dd8d6e352f2e": {
-  "s": "estadao-economia",
-  "t": "ampliar kepler mubadala oferece participacao premio weber",
-  "d": "2026-11-30"
- },
- "a3be35d6b16f1cb7": {
-  "s": "estadao-economia",
-  "t": "cancelamentos cartoes criacao invasao libera novos pluxee sistema virtuais",
-  "d": "2026-11-30"
- },
- "016a23da5169667a": {
-  "s": "estadao-economia",
-  "t": "alarmaram bancaria crise fazenda levaram lula medo recessao risco trabuco",
-  "d": "2026-11-30"
- },
- "bf7ff5c4428cb5c4": {
-  "s": "estadao-internacional",
-  "t": "comemora derrota direita espanha europa provoca reacoes sanchez trump vitoria",
-  "d": "2026-11-30"
- },
- "102a9e75b546e914": {
-  "s": "estadao-internacional",
-  "t": "alberto conservadora espanha feijoo lider nunez oposicao quem",
-  "d": "2026-11-30"
- },
- "9e62686e439d1bac": {
-  "s": "estadao-internacional",
-  "t": "absoluta direita espanha extrema maioria ter vence vox",
-  "d": "2026-11-30"
- },
- "d88813778726a3a8": {
-  "s": "estadao-internacional",
-  "t": "espanha extrema-direita indica maioria oposicao pesquisa possibilidade vitoria",
-  "d": "2026-11-30"
- },
- "6ced8faedab5df12": {
-  "s": "estadao-brasil",
-  "t": "alcantara falha foguete innospace lancado meses sebit sucesso sul-coreano tres",
-  "d": "2026-11-30"
- },
- "fd7c1edc05f07f56": {
-  "s": "tecmundo",
-  "t": "dragon games lancamentos legends monsters quest rayman retold semana",
-  "d": "2026-11-30"
- },
- "908e0a524b7e4380": {
-  "s": "agenciabrasil-politica",
-  "t": "100 acao assedio deputada eleitoral encerrar mil pagara",
-  "d": "2026-11-30"
- },
- "4732c2167ed65b55": {
-  "s": "agenciabrasil-politica",
-  "t": "dialogo eunicio lamenta lula morte oliveira respeitoso sempre",
-  "d": "2026-11-30"
- },
- "c368da9b99a6bba2": {
-  "s": "agenciabrasil-politica",
-  "t": "deputado eunicio ex-presidente federal morre oliveira senado",
-  "d": "2026-11-30"
- },
- "0d5a9d56c17d7b14": {
-  "s": "g1-politica",
-  "t": "costa elogia encontro escolha fazenda lula neto remarcar trabuco valdemar",
-  "d": "2026-11-30"
- },
- "62377ab22cc8e514": {
-  "s": "g1-politica",
-  "t": "auditorias cgu diretores divergencia divulgacao exoneracao meio pedem",
-  "d": "2026-11-30"
- },
- "8664604faaf3c190": {
-  "s": "g1-politica",
-  "t": "centro-direita derrota espanha lula parabeniza pp presidente sanchez vitoria",
-  "d": "2026-11-30"
- },
- "3480bf632c82c195": {
-  "s": "g1-politica",
-  "t": "coordenadora-geral criado grupo janeiro janja nomeada organizar posse presidencial",
-  "d": "2026-11-30"
- },
- "4e58f91953baff22": {
-  "s": "g1-politica",
-  "t": "ala alinhada bello favoritos lula ney salomao stf supremo vaga",
-  "d": "2026-11-30"
- },
- "e5119fbe03f47abe": {
-  "s": "g1-politica",
-  "t": "bolsonaro chapa contas eleitoral michelle pede procuradoria rejeicao senado",
-  "d": "2026-11-30"
- },
- "4e4680efa8766e3b": {
-  "s": "g1-politica",
-  "t": "deputado eunicio ex-ministro lamenta lula morte oliveira",
-  "d": "2026-11-30"
- },
- "35272fbf7d57e57f": {
-  "s": "g1-politica",
-  "t": "base bolsonarista dois implodem lados lula ora pressao reacao reuniao valdemar",
-  "d": "2026-11-30"
- },
- "a6d229e951bec3fa": {
-  "s": "g1-politica",
-  "t": "acertar escolha expectativas fiscais lula mas medidas negativas novas reverte tera trabuco",
-  "d": "2026-11-30"
- },
- "98baa29ff64125f0": {
-  "s": "g1-politica",
-  "t": "1855 assunto carlos comandar economia escolhido luiz lula pensa trabuco",
-  "d": "2026-11-30"
- },
- "652762fd127cb6ca": {
-  "s": "folha-poder",
-  "t": "13 comissao coordenadora janja lula nomeada outras pessoas posse",
-  "d": "2026-11-30"
- },
- "64f36fa5b6f05ba1": {
-  "s": "folha-poder",
-  "t": "265 agremiacoes filiados homens jovens menores mil novos partidos",
-  "d": "2026-11-30"
- },
- "0f1c97687d519d3a": {
-  "s": "folha-poder",
-  "t": "2027 assumir brilhante camara deve parente pelo rs ustra vaga",
-  "d": "2026-11-30"
- },
- "a42df72c4be3669d": {
-  "s": "folha-poder",
-  "t": "durante eleicoes estados impostas oficiais pedem perfis reducao restricoes tse",
-  "d": "2026-11-30"
- },
- "c692a450fd0d1f47": {
-  "s": "folha-poder",
-  "t": "extrema-direita racismo remigracao",
-  "d": "2026-11-30"
- },
- "9e3c3a27360284c3": {
-  "s": "folha-poder",
-  "t": "apoio brossard dao discurso hattem jurista parentes paulo reu van virar",
-  "d": "2026-11-30"
- },
- "23229a02516958ba": {
-  "s": "folha-poder",
-  "t": "debates domingo eunicio importantes lula morto nacionais oliveira participou",
-  "d": "2026-11-30"
- },
- "6b9e18b65e5a257e": {
-  "s": "folha-poder",
-  "t": "expoe fhc lula recalque relacao traco",
-  "d": "2026-11-30"
- },
- "1d07aecffca30f1a": {
-  "s": "folha-poder",
-  "t": "avalia congresso ir lula pec promulgacao seguranca",
-  "d": "2026-11-30"
- },
- "e84d5d4a8db48d43": {
-  "s": "folha-poder",
-  "t": "agricultura criticada familiar lula mantenha ministra movimentos mst pedem pelo",
-  "d": "2026-11-30"
- },
- "295d8fe5b0974dc4": {
-  "s": "poder360",
-  "t": "2026 3.271 brasil cria empregos formais outubro",
-  "d": "2026-11-30"
- },
- "65640d3297851816": {
-  "s": "poder360",
-  "t": "defende dialogo lula sostenes tentativa valdemar",
-  "d": "2026-11-30"
- },
- "a73da2a418fe4cf9": {
-  "s": "poder360",
-  "t": "camara cancelam depois eunicio morte oliveira senado votacoes",
-  "d": "2026-11-30"
- },
- "cad8c3c831973b9a": {
-  "s": "poder360",
-  "t": "alasca alerta gera magnitude tremor tsunami",
-  "d": "2026-11-30"
- },
- "e9d966924417615e": {
-  "s": "poder360",
-  "t": "1a agenda conjunta durigan febraban publica terao trabuco",
-  "d": "2026-11-30"
- },
- "acdc9306d04d8193": {
-  "s": "poder360",
-  "t": "espanha feijoo governar promete revanche",
-  "d": "2026-11-30"
- },
- "e33fb2e8fe167590": {
-  "s": "poder360",
-  "t": "abusos damares justificar mulheres religiao",
-  "d": "2026-11-30"
- },
- "52e8ae06fc936d4e": {
-  "s": "poder360",
-  "t": "16 big dezembro julgamento marca stf techs",
-  "d": "2026-11-30"
- },
- "391b8082082fcb2c": {
-  "s": "agenciabrasil-economia",
-  "t": "49 bilhoes outubro primario publico setor superavit",
-  "d": "2026-11-30"
- },
- "0915c90d8f8b34ec": {
-  "s": "agenciabrasil-economia",
-  "t": "2026 dolar eleva inflacao mercado projecoes",
-  "d": "2026-11-30"
- },
- "6609f8a81488a26b": {
-  "s": "agenciabrasil-economia",
-  "t": "1a decimo empresas esta pagar parcela segunda terceiro",
-  "d": "2026-11-30"
- },
- "0511464b9a04412c": {
-  "s": "agenciabrasil-economia",
-  "t": "fina imposto lote malha nesta paga receita renda segunda",
-  "d": "2026-11-30"
- },
- "be6b21458e5806d9": {
-  "s": "g1-economia",
-  "t": "agencia alema bancos ciberseguranca comprometida criptografia investiga usada",
-  "d": "2026-11-30"
- },
- "23378dc05aa373be": {
-  "s": "g1-economia",
-  "t": "14 acelere anthropic desenvolvimento dias espera evitar ia impoe proprio",
-  "d": "2026-11-30"
- },
- "279577d6b265caec": {
-  "s": "g1-economia",
-  "t": "83 anos avanca cinco divida maior outubro pib publica valor",
-  "d": "2026-11-30"
- },
- "59ce4aa8cb4ae587": {
-  "s": "g1-economia",
-  "t": "articulacoes china controlar exportacao pernas robos",
-  "d": "2026-11-30"
- },
- "e48c5b14caf315a9": {
-  "s": "g1-economia",
-  "t": "antidesmatamento argentina brasil europa farelo lei paga pelo soja vesperas",
-  "d": "2026-11-30"
- },
- "442d56ed2385e3dc": {
-  "s": "g1-economia",
-  "t": "apple brasil colecao fica fora iphone linha red retoma vermelha",
-  "d": "2026-11-30"
- },
- "631085ed82c60a6c": {
-  "s": "g1-economia",
-  "t": "ano bater bovina cara carne consumo deve este itau mostra porco recorde relatorio",
-  "d": "2026-11-30"
- },
- "33d04a9ad593d7ed": {
-  "s": "g1-economia",
-  "t": "aeroportos anuncia curta decolagem dumont embraer nova pista rio santos tecnologia",
-  "d": "2026-11-30"
- },
- "2d8af819957fb69b": {
-  "s": "g1-economia",
-  "t": "aplicativo caixa gera instabilidade reclamacoes redes sociais",
-  "d": "2026-11-30"
- },
- "414e1bb12b36c9f9": {
-  "s": "g1-economia",
-  "t": "aplicativos calculo dar energeticos incluir inflacao motos peso streaming tablets usadas",
-  "d": "2026-11-30"
- },
- "bfadcc3376b466b5": {
-  "s": "folha-mercado",
-  "t": "barrados bilionario center data local manifestantes maringa muda prefeitura reuniao",
-  "d": "2026-11-30"
- },
- "afee63a761f769ef": {
-  "s": "folha-mercado",
-  "t": "articula costa energia mas minas rui seguir silveira",
-  "d": "2026-11-30"
- },
- "6ca67919aa5ec6cd": {
-  "s": "folha-mercado",
-  "t": "acordo alcancar estao fusao jornal perto spacex tesla",
-  "d": "2026-11-30"
- },
- "46c30a1fdc8f8fa6": {
-  "s": "folha-mercado",
-  "t": "anuncia china controlar exportacao medidas pernas robos rodas",
-  "d": "2026-11-30"
- },
- "871372c5d0e9f128": {
-  "s": "folha-mercado",
-  "t": "acoes bahia bi estatal gas justica mitsui operacao suspende venda",
-  "d": "2026-11-30"
- },
- "f630a069f3708809": {
-  "s": "folha-mercado",
-  "t": "6x1 acelera autoatendimento busca empresas fim interesse maquinas pico relatam",
-  "d": "2026-11-30"
- },
- "6c0ca15e6dfb0157": {
-  "s": "folha-mercado",
-  "t": "boicote comentario enfrenta fitness fundador loja noivas roupas tailandesas",
-  "d": "2026-11-30"
- },
- "24e8820b9f14287e": {
-  "s": "folha-mercado",
-  "t": "compra mercado raros reddit relogios tiktok venda viram",
-  "d": "2026-11-30"
- },
- "32097e2f7b60cebc": {
-  "s": "folha-mercado",
-  "t": "aval continuidade extrajudicial justica oncoclinicas recuperacao",
-  "d": "2026-11-30"
- },
- "fae0d8b7e2785350": {
-  "s": "folha-mercado",
-  "t": "autorais decisao direitos india openai recorre violacao",
-  "d": "2026-11-30"
- },
- "1c2715e193771c96": {
-  "s": "infomoney",
-  "t": "minerais protetor solar ver",
-  "d": "2026-11-30"
- },
- "ef50722eeee3fb3e": {
-  "s": "infomoney",
-  "t": "2026 ainda aprovar lula ministro novo obstaculos stf tempo",
-  "d": "2026-11-30"
- },
- "970f40b1ec06bdbf": {
-  "s": "infomoney",
-  "t": "2027 acelerar bi caixa emissoes manter semana teria tesouro",
-  "d": "2026-11-30"
- },
- "8675df71748c6394": {
-  "s": "infomoney",
-  "t": "10 130 acao alta caminha dia magalu mglu3 novembro sobe",
-  "d": "2026-11-30"
- },
- "73df12ae91f72dca": {
-  "s": "infomoney",
-  "t": "comprar cyber especialistas monday pena respondem vale",
-  "d": "2026-11-30"
- },
- "674bf8717ce53e68": {
-  "s": "infomoney",
-  "t": "alta avanco dolar explica ibovespa sessao",
-  "d": "2026-11-30"
- },
- "0246b39b797aed2b": {
-  "s": "infomoney",
-  "t": "determina divida estadio justica juventus milhoes penhora quase",
-  "d": "2026-11-30"
- },
- "c3927c1199fe667c": {
-  "s": "infomoney",
-  "t": "day deve dizer mercado nesta terca vale vale3",
-  "d": "2026-11-30"
- },
- "ca615f2a0b8d539a": {
-  "s": "agenciabrasil-internacional",
-  "t": "apelacao condenacao corte mantem paris sarkozy",
-  "d": "2026-11-30"
- },
- "3acfc5baee3c77b6": {
-  "s": "agenciabrasil-internacional",
-  "t": "alberto direita espanhola feijoo lula nunez parabeniza vitoria",
-  "d": "2026-11-30"
- },
- "b2a5dab16d5cbf1b": {
-  "s": "agenciabrasil-internacional",
-  "t": "alasca alerta forte suspenso terremoto tsunami",
-  "d": "2026-11-30"
- },
- "67e2405e8393d7f2": {
-  "s": "g1-mundo",
-  "t": "continente derrota direita espanha esquerda europa mapa politico sanchez",
-  "d": "2026-11-30"
- },
- "3a7fc129d61bac2b": {
-  "s": "g1-mundo",
-  "t": "14 arqueologico atacama atletas chile deserto entrada esta franceses gigante ilegal prende sitio tarapaca",
-  "d": "2026-11-30"
- },
- "08f7c762e3669141": {
-  "s": "g1-mundo",
-  "t": "abascal centro direita discurso espanhola imigracao levou politica quem radical santiago",
-  "d": "2026-11-30"
- },
- "eea59ec4b2eb5218": {
-  "s": "g1-mundo",
-  "t": "brasileiro casal forcado manter mulher portugal preso situacao suspeito trabalho",
-  "d": "2026-11-30"
- },
- "9fe9b006ec1f583f": {
-  "s": "g1-mundo",
-  "t": "agencia autoriza devem entrar gaza inicio internacionais israel janeiro plano territorio tropas trump",
-  "d": "2026-11-30"
- },
- "6a0ae16840c1624b": {
-  "s": "g1-mundo",
-  "t": "atinge capital magnitude mexico pais sentido sul terremoto",
-  "d": "2026-11-30"
- },
- "940fd6ed07691b00": {
-  "s": "g1-mundo",
-  "t": "anos caso confirma financiamento frances ilegal libio prisao sarkozy sentenca tribunal",
-  "d": "2026-11-30"
- },
- "8728ee9d6a0056bc": {
-  "s": "g1-mundo",
-  "t": "alianca direita era espanha extrema fala netanyahu nova possivel vitoria",
-  "d": "2026-11-30"
- },
- "b7621fcf1a1f0533": {
-  "s": "g1-mundo",
-  "t": "acontece direita espanha formacao governo guinada novo passos proximos",
-  "d": "2026-11-30"
- },
- "35f07c5fc5d0ea24": {
-  "s": "g1-mundo",
-  "t": "direita eleicoes espanha extrema fala lider mudanca pais profunda resultado",
-  "d": "2026-11-30"
- },
- "da50cd7d4feb92d4": {
-  "s": "folha-mundo",
-  "t": "direita eleicao espanhois esperar feijoo governe lider lula parabeniza todos",
-  "d": "2026-11-30"
- },
- "97a3dbae628228d6": {
-  "s": "folha-mundo",
-  "t": "anos condenacao franca justica mantem prisao sarkozy",
-  "d": "2026-11-30"
- },
- "f32f70f5e7df3cee": {
-  "s": "folha-mundo",
-  "t": "anos chanceler europa guerra planeja russia",
-  "d": "2026-11-30"
- },
- "bf11e616a79e7017": {
-  "s": "folha-mundo",
-  "t": "acusado chefiar crimes duterte esquadrao ex-presidente filipinas julga morte tpi",
-  "d": "2026-11-30"
- },
- "968d3bcc2abbfedd": {
-  "s": "folha-mundo",
-  "t": "brasil comercio discutir energia ministro seguranca venezuelano visita",
-  "d": "2026-11-30"
- },
- "c3947f48bd2ad939": {
-  "s": "folha-mundo",
-  "t": "antes china dialogo estado fara jong-un kim possivel retomada trump visita",
-  "d": "2026-11-30"
- },
- "c23f588afae479c6": {
-  "s": "folha-mundo",
-  "t": "comando deixa derrota eleitoral espanha pedro psoe sanchez",
-  "d": "2026-11-30"
- },
- "62f599ec42ee46de": {
-  "s": "bbc-brasil",
-  "t": "bruna deborah estamos fez gravar julgamento maternidade momento muito num preconceito repensar revela secco surfistinha",
-  "d": "2026-11-30"
- },
- "8b9a87bac6104db0": {
-  "s": "bbc-brasil",
-  "t": "2015 comparar crise dilma escolha fazenda lula trabuco",
-  "d": "2026-11-30"
- },
- "875a6350950cb8ed": {
-  "s": "bbc-brasil",
-  "t": "abascal centro direita discurso espanhola imigracao levou politica quem radical santiago",
-  "d": "2026-11-30"
- },
- "c3ea24f2fe186c59": {
-  "s": "bbc-brasil",
-  "t": "coluna deve evitar manter movimentos saudavel voce",
-  "d": "2026-11-30"
- },
- "f798b2653a63b363": {
-  "s": "bbc-brasil",
-  "t": "direita entrar espanha governo mudar radical razoes vitoria",
-  "d": "2026-11-30"
- },
- "e929d15758f7b137": {
-  "s": "bbc-brasil",
-  "t": "2027 comeca copa feminina ingressos mundo precisa saber terca tudo venda voce",
-  "d": "2026-11-30"
- },
- "9782e1c7825e7b8e": {
-  "s": "bbc-brasil",
-  "t": "100 durante emboscada farrapos guerra historia massacre negros porongos soldados vitimou",
-  "d": "2026-11-30"
- },
- "19ca4e23c9227195": {
-  "s": "agenciabrasil-geral",
-  "t": "data dia evangelico feriado onde",
-  "d": "2026-11-30"
- },
- "2c2d4d51eb683143": {
-  "s": "agenciabrasil-geral",
-  "t": "causa fiacao fogo linha panico passageiros pega sp trem",
-  "d": "2026-11-30"
- },
- "8f3da455edfe9a4c": {
-  "s": "folha-cotidiano",
-  "t": "100 agua-viva aracaju atletas caravela durante prova queimaduras sofrem",
-  "d": "2026-11-30"
- },
- "027393f271ab11b3": {
-  "s": "folha-cotidiano",
-  "t": "atuacao dino federal governo incendios manda maranhao reforcar",
-  "d": "2026-11-30"
- },
- "8a414e61f5ee2594": {
-  "s": "folha-cotidiano",
-  "t": "casa cedulas contrarregra documentos falsos justica manter preso reu rj torna",
-  "d": "2026-11-30"
- },
- "9922114e7e4644e4": {
-  "s": "folha-cotidiano",
-  "t": "decoracao inquerito instaura investigar ministerio natal paulo publico",
-  "d": "2026-11-30"
- },
- "72c98e2ad6a1341c": {
-  "s": "folha-cotidiano",
-  "t": "100 durante emboscada farrapos guerra historia massacre negros porongos soldados vitimou",
-  "d": "2026-11-30"
- },
- "d8f15fd6b8dcb1ee": {
-  "s": "folha-cotidiano",
-  "t": "90 anos dirigivel exatos ha hindenburg paulo sobrevoava",
-  "d": "2026-11-30"
- },
- "1e667371df8d9c6a": {
-  "s": "folha-cotidiano",
-  "t": "200 chegam decada delegados internas investigacoes marcadas morosidade sp ultima",
-  "d": "2026-11-30"
- },
- "174579ff2a897a1b": {
-  "s": "folha-cotidiano",
-  "t": "16 adolescente anos colega escola esfaqueia frente paulo sul zona",
-  "d": "2026-11-30"
- },
- "c3a3b7b018931c12": {
-  "s": "folha-cotidiano",
-  "t": "afeta grande linhas miracatiba paralisacao paulo transporte viacao",
-  "d": "2026-11-30"
- },
- "a9dee57303ba9642": {
-  "s": "folha-cotidiano",
-  "t": "0h 1o anchieta-imigrantes comeca flow free funcionar sistema terca",
-  "d": "2026-11-30"
- },
- "82068c9468dd452a": {
-  "s": "tecnoblog",
-  "t": "amazon anuncia brigar google ia microsoft office pacote",
-  "d": "2026-11-30"
- },
- "f2a9f85c231c0e27": {
-  "s": "tecnoblog",
-  "t": "5g brasil chamada libera via vivo",
-  "d": "2026-11-30"
- },
- "2db903cf747b3c6e": {
-  "s": "tecnoblog",
-  "t": "cair felinos imita pe reflexo robo-gato",
-  "d": "2026-11-30"
- },
- "b795ea674104138e": {
-  "s": "tecnoblog",
-  "t": "chatbot cria criptografia ia ponta startup",
-  "d": "2026-11-30"
- },
- "4bf41f39ab80dffa": {
-  "s": "tecnoblog",
-  "t": "barato cyber esta galaxy linha magalu monday s25 top ultra",
-  "d": "2026-11-30"
- },
- "97cc9bf4a9e22488": {
-  "s": "tecnoblog",
-  "t": "admite bloqueia contas engano google usuarios",
-  "d": "2026-11-30"
- },
- "c2721eb7a03af0a0": {
-  "s": "tecnoblog",
-  "t": "antes atualizem iphone pede quanto telegram",
-  "d": "2026-11-30"
- },
- "a38cd86c377b6990": {
-  "s": "tecnoblog",
-  "t": "dados golpes gta isca pc roubam senhas vira",
-  "d": "2026-11-30"
- },
- "edc6d3799d6043c0": {
-  "s": "google-ai-blog",
-  "t": "control history model out re rolling search services training",
-  "d": "2026-11-30"
- },
- "634c2ce0d7b8a6b8": {
-  "s": "mit-tech-review-ai",
-  "t": "ai encryption here know need potential threat",
-  "d": "2026-11-30"
- },
- "b627dad8f3a79d80": {
-  "s": "mit-tech-review-ai",
-  "t": "ai frontier greater lab physical zurich",
-  "d": "2026-11-30"
- },
- "04b1b170786e834f": {
-  "s": "mit-tech-review-ai",
-  "t": "ai learn learns us",
-  "d": "2026-11-30"
- },
- "eed62689a4a94430": {
-  "s": "ars-technica-ai",
-  "t": "address ai anthropic concerns delays improvement model safety self training",
-  "d": "2026-11-30"
- },
- "220a84b332651504": {
-  "s": "ars-technica-ai",
-  "t": "ambitions apple crush hardware openai trying",
-  "d": "2026-11-30"
- },
- "bb93a523288f8647": {
-  "s": "techcrunch-ai",
-  "t": "ai-driven alien chemistry discovery points science way",
-  "d": "2026-11-30"
- },
- "b9f86688f0e4ef39": {
-  "s": "techcrunch-ai",
-  "t": "ai backtracks controversial google policy training",
-  "d": "2026-11-30"
- },
- "16cce5f2ac5b261c": {
-  "s": "techcrunch-ai",
-  "t": "chip controls hires nvidia requirements tightens tracking",
-  "d": "2026-11-30"
- },
- "0cfad3f0695b6c5a": {
-  "s": "techcrunch-ai",
-  "t": "ai amodei anthropic calls delays frontier laws model next slow",
-  "d": "2026-11-30"
- },
- "e8e8e75816ef408c": {
-  "s": "techcrunch-ai",
-  "t": "china gigabyte malaysia nvidia reportedly servers shipped taiwan were",
-  "d": "2026-11-30"
- },
- "272293a0d751cca7": {
-  "s": "techcrunch-ai",
-  "t": "ai apple deals make more news publishers siri strikes useful",
-  "d": "2026-11-30"
- },
- "c22a35ef9c87a714": {
-  "s": "techcrunch-ai",
-  "t": "ai bridge building collapses predict space startup uses",
-  "d": "2026-11-30"
- },
- "6d5adede3e0c0e65": {
-  "s": "techcrunch-ai",
-  "t": "2.2b cpu hits next-gen nuvacore startup valuation",
-  "d": "2026-11-30"
- },
- "14fef7d23c96cb64": {
-  "s": "camara-noticias",
-  "t": "2027 65 aumento esporte ministerio orcamento preve recursos relatorio setorial",
-  "d": "2026-11-30"
- },
- "8d2bf587d8085104": {
-  "s": "camara-noticias",
-  "t": "2027 ambiente bilhoes emendas integracao meio orcamento recebem",
-  "d": "2026-11-30"
- },
- "1ea882cfde95f814": {
-  "s": "camara-noticias",
-  "t": "adia comissao especial maioridade parecer penal quarta-feira reducao votacao",
-  "d": "2026-11-30"
- },
- "a3c79c28a9ed2b8a": {
-  "s": "camara-noticias",
-  "t": "aposentados cancelado debate digital pensionistas portabilidade riscos",
-  "d": "2026-11-30"
- },
- "6852a7611349ecd5": {
-  "s": "camara-noticias",
-  "t": "atividades camara cancela desta legislativas segunda terca-feira",
-  "d": "2026-11-30"
- },
- "a37a22422e8b0fd5": {
-  "s": "estadao-politica",
-  "t": "camara cancelam eunicio morte oliveira senado votacoes",
-  "d": "2026-11-30"
- },
- "b2c071ea769c6732": {
-  "s": "estadao-politica",
-  "t": "bolsonaro campanha contas desaprovacao irregularidades michelle mpe pede ve",
-  "d": "2026-11-30"
- },
- "a6dd845903a16c8a": {
-  "s": "estadao-politica",
-  "t": "constante debates eunicio homenagem importantes lula oliveira presenca presta",
-  "d": "2026-11-30"
- },
- "20fa247bc60cf059": {
-  "s": "estadao-politica",
-  "t": "castro claudio douglas formacao governo propostas quadros repete rio ruas",
-  "d": "2026-11-30"
- },
- "1f399b707b6aa95d": {
-  "s": "estadao-politica",
-  "t": "confira contradicao entrou nomeacao quem trabuco",
-  "d": "2026-11-30"
- },
- "17d5344509dcd276": {
-  "s": "estadao-politica",
-  "t": "29 domestica milhoes mulheres numero populacao quase sofreram sul toda violencia",
-  "d": "2026-11-30"
- },
- "403a9c109092a28e": {
-  "s": "estadao-politica",
-  "t": "descobrir fez identidade justica mafia mensagem pcc pf soltou traficante",
-  "d": "2026-11-30"
- },
- "7d748f363cdf49c4": {
-  "s": "estadao-politica",
-  "t": "alckmin coringa criticas escudo funciona lula nome seguranca",
-  "d": "2026-11-30"
- },
- "63523f3e3b4b7138": {
-  "s": "estadao-politica",
-  "t": "bancada empresa financiado grupo investiga pcc politico promotoria transwolff",
-  "d": "2026-11-30"
- },
- "ea630e3f7904278b": {
-  "s": "cnn-brasil",
-  "t": "90 99 adesao carro esta mes partir plano seguro",
-  "d": "2026-11-30"
- },
- "25b2723321fff408": {
-  "s": "cnn-brasil",
-  "t": "chaves dia entrega levar participa quem",
-  "d": "2026-11-30"
- },
- "c83b328079d4985e": {
-  "s": "cnn-brasil",
-  "t": "cai helicoptero parana recem-nascido resgatar rural samu zona",
-  "d": "2026-11-30"
- },
- "9d9dcb458fe88fe6": {
-  "s": "cnn-brasil",
-  "t": "africa atacada hipopotamo medica morre sul",
-  "d": "2026-11-30"
- },
- "d491f908e9fdb5ce": {
-  "s": "cnn-brasil",
-  "t": "cartazes engasgos exibir lei lula obriga restaurantes sanciona",
-  "d": "2026-11-30"
- },
- "c7668383a6768d85": {
-  "s": "cnn-brasil",
-  "t": "argentina brasil comercio intacto milei segue",
-  "d": "2026-11-30"
- },
- "d9967762ed4cf5bb": {
-  "s": "cnn-brasil",
-  "t": "anvisa aprova avancado cancer novo pulmao remedio",
-  "d": "2026-11-30"
- },
- "b8537d0c71a49f2a": {
-  "s": "cnn-brasil",
-  "t": "aumento bolivia criticar diesel greve transportes",
-  "d": "2026-11-30"
- },
- "3e372aaf6af3db42": {
-  "s": "cnn-brasil",
-  "t": "espanha feijoo formar governo lider negociara ultradireita",
-  "d": "2026-11-30"
- },
- "122e6c797bb6e69c": {
-  "s": "cnn-brasil",
-  "t": "boa buscar defende dialogo intencao lider lula pl valdemar",
-  "d": "2026-11-30"
- },
- "470720a3b7efaa0d": {
-  "s": "cnn-brasil",
-  "t": "cidade decoracao gasto investigar milionario mp natal sp",
-  "d": "2026-11-30"
- },
- "ce7b12314b31ccc4": {
-  "s": "cnn-brasil",
-  "t": "22 ala deputados governista mapeia pl planalto senadores",
-  "d": "2026-11-30"
- },
- "4b0520064f8d636a": {
-  "s": "cnn-brasil",
-  "t": "arcelormittal fatia majoritaria sul-africana unidade vende",
-  "d": "2026-11-30"
- },
- "f1cbeaf312edb581": {
-  "s": "cnn-brasil",
-  "t": "3o alta anualizada canada pib trimestre",
-  "d": "2026-11-30"
- },
- "e2ea617f27986dbc": {
-  "s": "cnn-brasil",
-  "t": "bahia brb contrato derrube fux pede prorrogacao tj-ba",
-  "d": "2026-11-30"
- },
- "a8fbf6d6baa56bd9": {
-  "s": "veja",
-  "t": "exercito fronteira impoe milionario operacao prejuizo regiao",
-  "d": "2026-11-30"
- },
- "8225147e6f0366b6": {
-  "s": "veja",
-  "t": "conversar costa interesse lula maior neto pl presidente ter valdemar",
-  "d": "2026-11-30"
- },
- "4c98b46ca4f2f148": {
-  "s": "veja",
-  "t": "cinco combate dias dino flavio governo incendios manda maranhao reforcar",
-  "d": "2026-11-30"
- },
- "7edd850ef12183af": {
-  "s": "veja",
-  "t": "assombra bitcoin fantasma financeiro sistema todo",
-  "d": "2026-11-30"
- },
- "72a8e2afab7724fa": {
-  "s": "veja",
-  "t": "fogo lula promessa prova sera trabuco",
-  "d": "2026-11-30"
- },
- "d3fce6e326d8b9b1": {
-  "s": "veja",
-  "t": "cancelada costa estava lula neto reuniao tras valdemar",
-  "d": "2026-11-30"
- },
- "b37214bc18096427": {
-  "s": "veja",
-  "t": "bradesco cautela fazenda ida trabuco",
-  "d": "2026-11-30"
- },
- "08354b6342467a87": {
-  "s": "veja",
-  "t": "50 argentina bilhoes explorar fecha gas megacontrato patagonia us",
-  "d": "2026-11-30"
- },
- "93d68bdb12d168b7": {
-  "s": "veja",
-  "t": "grandes laboratorio manobras navios planejar ponte salvador-itaparica simular usp",
-  "d": "2026-11-30"
- },
- "232c95cd3ae957c6": {
-  "s": "veja",
-  "t": "aliado cotado derrota direitista espanha lula parabeniza premie sanchez",
-  "d": "2026-11-30"
- },
- "54f67d977e411641": {
-  "s": "cartacapital",
-  "t": "chile congresso kast ministro pedofilos penas reduzir suspender",
-  "d": "2026-11-30"
- },
- "79e0bf97693cd6e3": {
-  "s": "cartacapital",
-  "t": "eleitoral espanha feijoo lula parabeniza parceria pela reafirma vitoria",
-  "d": "2026-11-30"
- },
- "2af45257453bf9fc": {
-  "s": "cartacapital",
-  "t": "caldas decreta emergencia mg pocos temporal",
-  "d": "2026-11-30"
- },
- "a32bee381069bf03": {
-  "s": "cartacapital",
-  "t": "culpado declarado ex-presidente financiamento frances julgamento libio nicolas sarkozy",
-  "d": "2026-11-30"
- },
- "38d7cbddc797c8ab": {
-  "s": "cartacapital",
-  "t": "bolsonaro julga nesta pena reducao semana sera stf",
-  "d": "2026-11-30"
- },
- "e8d94039a17c5885": {
-  "s": "cartacapital",
-  "t": "aponta brasileiro confianca consumidor eleicao ipsos sobe",
-  "d": "2026-11-30"
- },
- "915bcc4777a13a01": {
-  "s": "cartacapital",
-  "t": "anistia discutiu edinho golpistas nunca pt rebate valdemar",
-  "d": "2026-11-30"
- },
- "e357b6e47f00f4ef": {
-  "s": "cartacapital",
-  "t": "fina imposto libera lote malha nesta receita renda segunda",
-  "d": "2026-11-30"
- },
- "ada7c632debb9f7c": {
-  "s": "exame",
-  "t": "analistas cfos conhecer ferramentas financas gerentes ia precisam",
-  "d": "2026-11-30"
- },
- "e4cb7cd84b9c50b7": {
-  "s": "exame",
-  "t": "anthropic australia center data disse esse estado",
-  "d": "2026-11-30"
- },
- "6962dca8d194ef2d": {
-  "s": "exame",
-  "t": "15 calculo checou feito ibm minutos quantico resultado",
-  "d": "2026-11-30"
- },
- "72ca026a0b524d8f": {
-  "s": "exame",
-  "t": "abaixo capital condicoes dolar economista ficar polo segundo",
-  "d": "2026-11-30"
- },
- "a4b7bf0704edd1ca": {
-  "s": "exame",
-  "t": "agua atrasar cashback conta corre reforma risco setor tributaria",
-  "d": "2026-11-30"
- },
- "c6956c5a7b290c74": {
-  "s": "exame",
-  "t": "85 app esta fora ia ifood leva mil mira quase quem restaurantes",
-  "d": "2026-11-30"
- },
- "3c46656b84e73216": {
-  "s": "exame",
-  "t": "4g 5g 6g ainda assinaturas esta mas menos proxima vesperas virada",
-  "d": "2026-11-30"
- },
- "5b29c2b08f64aad5": {
-  "s": "exame",
-  "t": "13o 1a acaba caiu fazer hoje parcela prazo receber salario",
-  "d": "2026-11-30"
- },
- "4e1bb552f51e5d60": {
-  "s": "exame",
-  "t": "aliado derrota espanha feijoo lula parabeniza",
-  "d": "2026-11-30"
- },
- "4d282b4a0af5a8fc": {
-  "s": "exame",
-  "t": "20 aeroportos desembarque embarque gratuitos minutos poderao ter terminais",
-  "d": "2026-11-30"
- },
- "e65be5021dac5628": {
-  "s": "moneytimes",
-  "t": "bolsonaro campanha contas desaprovacao irregularidades michelle mpe pede pl ve",
-  "d": "2026-11-30"
- },
- "9c0e0c5581fac3bd": {
-  "s": "moneytimes",
-  "t": "agora coordenadora janja lula nomeada oficial posse presidencial",
-  "d": "2026-11-30"
- },
- "7de13fcdae5a61fb": {
-  "s": "moneytimes",
-  "t": "2.0 banco bb comando expectativa lula meio reune tarciana troca",
-  "d": "2026-11-30"
- },
- "acbc02e4636989e6": {
-  "s": "moneytimes",
-  "t": "agora autonomia avaliar boa brasil economista ele golaco mas preciso tera trabuco",
-  "d": "2026-11-30"
- },
- "3905419704077c50": {
-  "s": "moneytimes",
-  "t": "cumprimenta eleicoes espanha europeu feijoo lider lula novo nunez pais pela quem vitoria",
-  "d": "2026-11-30"
- },
- "a6fbc5336afeaf86": {
-  "s": "moneytimes",
-  "t": "anthropic artificial ceo detalha freio impor inteligencia mao melhorias plano",
-  "d": "2026-11-30"
- },
- "64ce256760b02fea": {
-  "s": "rfi-brasil",
-  "t": "167 brasileira colecao dedicada faixas funk jazz mortaigne musica pop reune samba veronique",
-  "d": "2026-11-30"
- },
- "2e17986455719078": {
-  "s": "rfi-brasil",
-  "t": "egito franca herancas musical parceria une zerzura",
-  "d": "2026-11-30"
- },
- "0b5c9a0602aa7340": {
-  "s": "rfi-brasil",
-  "t": "anos condenado ex-presidente frances imediata nicolas prisao reclusao sarkozy",
-  "d": "2026-11-30"
- },
- "6389891bf6da96ac": {
-  "s": "rfi-brasil",
-  "t": "cruzam estonia fecha fronteira narva passagem russia ultimos viajantes",
-  "d": "2026-11-30"
- },
- "35b0544883c48e00": {
-  "s": "rfi-brasil",
-  "t": "abordar china deve estado jong-un kim norte-coreano nuclear programa visita",
-  "d": "2026-11-30"
- },
- "bc19076afd8a29fd": {
-  "s": "rfi-brasil",
-  "t": "abuso alerta alta amazonia exploracao indigenas meninas mostra mulheres onu relatorio",
-  "d": "2026-11-30"
- },
- "a5b0d907f1ad0c30": {
-  "s": "dw-brasil",
-  "t": "brasileira jogadora presa russia sabe",
-  "d": "2026-11-30"
- },
- "61aa84980f480320": {
-  "s": "dw-brasil",
-  "t": "alemanha aposentadorias busca colapso evitar previdencia reformar",
-  "d": "2026-11-30"
- },
- "1e9869fb6a4161fe": {
-  "s": "dw-brasil",
-  "t": "alerta amazonia garimpo humano leva onu ouro trafico",
-  "d": "2026-11-30"
- },
- "cc83220aab06a7fe": {
-  "s": "dw-brasil",
-  "t": "acontece direita era espanha fim guinada sanchez",
-  "d": "2026-11-30"
- },
- "f7dc30d8e30bb592": {
-  "s": "dw-brasil",
-  "t": "alberto conservador espanha feijoo governar lider podera quem",
-  "d": "2026-11-30"
- },
- "8b9a32d5bcd3512a": {
-  "s": "dw-brasil",
-  "t": "drogas duterte filipinas guerra quem rodrigo",
-  "d": "2026-11-30"
- },
- "8b65fb403e76315a": {
-  "s": "folha-ciencia",
-  "t": "estudos federal incendio pernambuco pesquisadores retomar tentam universidade",
-  "d": "2026-11-30"
- },
- "8a8ede3106ad00cc": {
-  "s": "folha-saude",
-  "t": "cautela criterios especialistas estudo hormonal mas menopausa novos pedem propoe terapia",
-  "d": "2026-11-30"
- },
- "a961503c19a712d1": {
-  "s": "folha-saude",
-  "t": "6.000 autoridades congo democratica ebola mortes passam republica saude",
-  "d": "2026-11-30"
- },
- "d7c4332a3caa6611": {
-  "s": "folha-saude",
-  "t": "arterial diabetes diagnostico importa pressao tambem",
-  "d": "2026-11-30"
- },
- "d702fc6651a34087": {
-  "s": "folha-saude",
-  "t": "anvisa aprova canetas diabetes duas novas obesidade",
-  "d": "2026-11-30"
- },
- "dd3158327c3f6ae9": {
-  "s": "folha-saude",
-  "t": "estudo liga maior mentais personalidade risco tracos transtornos",
-  "d": "2026-11-30"
- },
- "8a0bedcea21eb38f": {
-  "s": "folha-saude",
-  "t": "cuidado desafia exige hiv pelo personalizado populacao sus tratamento velha",
-  "d": "2026-11-30"
- },
- "803a0ab93631796f": {
-  "s": "folha-ambiente",
-  "t": "afundam artificial eua recife tornara transatlantico",
-  "d": "2026-11-30"
- },
- "d27f3b26c1265f87": {
-  "s": "olhar-digital",
-  "t": "atualizacao desde gta lancamento maior mudou recebe",
-  "d": "2026-11-30"
- },
- "78e6da94f75bb5fa": {
-  "s": "olhar-digital",
-  "t": "amazon bom caro custar estas opcoes precisa promocao smartwatch",
-  "d": "2026-11-30"
- },
- "ccef2105f2bf9d79": {
-  "s": "olhar-digital",
-  "t": "amazon disputar escritorio espaco google ia lanca microsoft pacote",
-  "d": "2026-11-30"
- },
- "6d45646de946fead": {
-  "s": "olhar-digital",
-  "t": "amazon economize estas jogos ofertas selecionadas xbox",
-  "d": "2026-11-30"
- },
- "80c8d548a713f018": {
-  "s": "olhar-digital",
-  "t": "bicampeonato conquista fatura fire fluxo free milhao mundial w7m",
-  "d": "2026-11-30"
- },
- "0b4a318aa26c72dc": {
-  "s": "olhar-digital",
-  "t": "agora gta jogos melhores promocao ps5 selecionamos spider-man vi",
-  "d": "2026-11-30"
- },
- "f1ddce3c4ab7e03c": {
-  "s": "olhar-digital",
-  "t": "20 aids anos apple combate lanca marcar produtos vermelhos",
-  "d": "2026-11-30"
- },
- "74340ee994d2c11d": {
-  "s": "olhar-digital",
-  "t": "bluetooth caixas curte lugar melhores musica promocao qualquer som",
-  "d": "2026-11-30"
- },
- "3740caed4185115e": {
-  "s": "olhar-digital",
-  "t": "inteligentes oculos pais reino restringir unido venda",
-  "d": "2026-11-30"
- },
- "4bb9bc4f5b285729": {
-  "s": "canaltech",
-  "t": "assista cai gato mit pe robo sempre",
-  "d": "2026-11-30"
- },
- "4725c24b1742135f": {
-  "s": "canaltech",
-  "t": "celular comandos ia personalizar samsung testa texto",
-  "d": "2026-11-30"
- },
- "532a9acbea789d16": {
-  "s": "canaltech",
-  "t": "anatel brasil funcionar libera nova operadora",
-  "d": "2026-11-30"
- },
- "98fa1798d247fd52": {
-  "s": "canaltech",
-  "t": "100 atualizacao correcoes desde gta lancamento maior recebe",
-  "d": "2026-11-30"
- },
- "385b6b1ee69fe2db": {
-  "s": "canaltech",
-  "t": "aberto ambicioso cancelado ea inedito mostra mundo orca pela star wars",
-  "d": "2026-11-30"
- },
- "b028f5e35fa50da8": {
-  "s": "canaltech",
-  "t": "868 balizas carro china eletrico fazendo flagrado motivo sozinho",
-  "d": "2026-11-30"
- },
- "3e0e74cd1f575abf": {
-  "s": "the-verge",
-  "t": "apple best cyber deals gear ipads monday other watches",
-  "d": "2026-11-30"
- },
- "9a587bf03435418b": {
-  "s": "the-verge",
-  "t": "entirely era first kicks off star starfighter trailer wars",
-  "d": "2026-11-30"
- },
- "b764b423f8cf366d": {
-  "s": "the-verge",
-  "t": "30 50-ish cyber deals found less monday snag",
-  "d": "2026-11-30"
- },
- "f434d2b098b6b0f5": {
-  "s": "the-verge",
-  "t": "battery easy ifixit reveals revised some swaps switch teardown",
-  "d": "2026-11-30"
- },
- "066dd6993b87a2bb": {
-  "s": "the-verge",
-  "t": "best cyber deals far found monday so ve",
-  "d": "2026-11-30"
- },
- "2cb265dc8cfa5f83": {
-  "s": "wired-ai",
-  "t": "actual ai arrived chatbot encrypted end-to-end has sort",
-  "d": "2026-11-30"
- },
- "7ad943940759cd89": {
-  "s": "wired-ai",
-  "t": "aa ai being dealer drug friends inside like",
-  "d": "2026-11-30"
- },
- "6456dc8c935bcc39": {
-  "s": "nasa-news",
-  "t": "galaxy hubble milky similar studies way",
-  "d": "2026-11-30"
- },
- "936b9095c7463953": {
-  "s": "nasa-news",
-  "t": "2026 30 apod before cluster november star supermoon",
-  "d": "2026-11-30"
- },
- "f19a7c686ba2ef59": {
-  "s": "nasa-news",
-  "t": "alpenglow bathes gold himalayas",
-  "d": "2026-11-30"
- },
- "08e65ab84f4ced65": {
-  "s": "space-com",
-  "t": "astronomers discover explosion invincible own star supernova survived",
-  "d": "2026-11-30"
- },
- "34fd3c8f121cda18": {
-  "s": "space-com",
-  "t": "2nd classified doubleheader force launches leg mission space spaceflight spacex",
-  "d": "2026-11-30"
- },
- "df9c904f900e6832": {
-  "s": "space-com",
-  "t": "2026 30 astronauts day earth iss melt moon nov photo space watch",
-  "d": "2026-11-30"
- },
- "294ed5e4e706c088": {
-  "s": "space-com",
-  "t": "accurate been cheaper christmas cyber fan gift monday never perfect projector scientifically shopping space star",
-  "d": "2026-11-30"
- },
- "8213a788a50eb4a9": {
-  "s": "space-com",
-  "t": "alien could detected nasa reveal ripples space-time spacecraft worlds",
-  "d": "2026-11-30"
- },
- "0b466df1bea27e83": {
-  "s": "universe-today",
-  "t": "50 almost antarctic hole largest one ozone was year years",
-  "d": "2026-11-30"
- },
- "87fc552974041726": {
-  "s": "spacenews",
-  "t": "flight in-house maiden operations orbital ossie space technologies technology ten uarx validates",
-  "d": "2026-11-30"
- },
- "e9d4474d2b6dac7b": {
-  "s": "robohub",
-  "t": "built creepy deliberately feel find one out robots some",
-  "d": "2026-11-30"
- },
- "95ca3a2dec66d66d": {
-  "s": "g1-tecnologia",
-  "t": "ataques avanco ciberseguranca empresas ficam ia invasoes meio recusam sobrecarregadas vitimas",
-  "d": "2026-11-30"
- },
- "df815d297def3bc1": {
-  "s": "g1-tecnologia",
-  "t": "conteudo denuncias europeia evitar facilitar ilegal meta multas uniao",
-  "d": "2026-11-30"
- },
- "a9b4da79dfe0beb9": {
-  "s": "oglobo",
-  "t": "analisa david ela era estatua estudo explica gay homens influencia michelangelo percepcao porque postura",
-  "d": "2026-11-30"
- },
- "d680cc4280cf4bb1": {
-  "s": "oglobo",
-  "t": "alemanha ameaca ataque fechado mercado natal",
-  "d": "2026-11-30"
- },
- "71239b48c0aa5b03": {
-  "s": "oglobo",
-  "t": "area cai deixa feridas helicoptero parana pessoas rural samu tres",
-  "d": "2026-11-30"
- },
- "09069cf51fa0c1a0": {
-  "s": "oglobo",
-  "t": "adia anthropic ia lancamento melhorar modelo padrao seguranca",
-  "d": "2026-11-30"
- },
- "cd0e98734bd79a8d": {
-  "s": "oglobo",
-  "t": "2027 brilhante deputado deve federal herdar pelo primo rs ustra vaga",
-  "d": "2026-11-30"
- },
- "492bba0048006b09": {
-  "s": "oglobo",
-  "t": "comando janja lula oficializa organizacao planalto posse",
-  "d": "2026-11-30"
- },
- "f027b90c2e82fa6e": {
-  "s": "oglobo",
-  "t": "ampliar cop31 depende estabelece mas materiais metas reciclados recursos reduzir residuos tema uso",
-  "d": "2026-11-30"
- },
- "9aca67648ad9c50b": {
-  "s": "oglobo",
-  "t": "17 acusado anos carro casa cerebral eua hemorragia invadir menino motorista sofre",
-  "d": "2026-11-30"
- },
- "a5cda3579f486b02": {
-  "s": "oglobo",
-  "t": "cinco combate dias dino federal governo maranhao queimadas reforcar",
-  "d": "2026-11-30"
- },
- "826507c9ccf8aa18": {
-  "s": "oglobo",
-  "t": "10 amareladas apenas caseiro esta este flores folhas leva minutos orquidea planta remedio salvar secas",
-  "d": "2026-11-30"
- },
- "f04a94f931a3351f": {
-  "s": "oglobo",
-  "t": "22 25 afetam caldas chuvas deixa desabrigados emergencia mil pessoas pocos situacao",
-  "d": "2026-11-30"
- },
- "316fbca5cd80e672": {
-  "s": "oglobo",
-  "t": "acordo avanca combustiveis cop31 evita fosseis gas mas petroleo recuo saida",
-  "d": "2026-11-30"
- },
- "182527ec41f5974b": {
-  "s": "valor",
-  "t": "ano apostas cvm fim lobo planeja preditivas regular",
-  "d": "2026-11-30"
- },
- "35d1e49535532962": {
-  "s": "valor",
-  "t": "apesar bolsas eleicoes espanha estaveis europa ficam folego otimismo perdem recuperacao techs",
-  "d": "2026-11-30"
- },
- "9a6bfe6d431c665d": {
-  "s": "valor",
-  "t": "2026 antecipada decimo deve paga parcela quando salario segunda sera terceiro",
-  "d": "2026-11-30"
- },
- "f9186660fc741a2c": {
-  "s": "valor",
-  "t": "armadas bolivia forcas greves inicio meio mobilizacao ordena pais todo",
-  "d": "2026-11-30"
- },
- "bc494f9b3e4bc2af": {
-  "s": "valor",
-  "t": "acordo bahia brb caixa contesta contrato decisao fux prorrogou tj-ba",
-  "d": "2026-11-30"
- },
- "3968d5e9307c1e7c": {
-  "s": "valor",
-  "t": "agro bb convoca debater divida durigan lula negativo presidente resultado",
-  "d": "2026-11-30"
- },
- "853eb5193ccf727c": {
-  "s": "valor",
-  "t": "anos atinge cerca economia elevado fgv incerteza nivel novembro",
-  "d": "2026-11-30"
- },
- "32c95332cf4fb856": {
-  "s": "valor",
-  "t": "ataques autonomia energetica hospital investe kiev meio russia",
-  "d": "2026-11-30"
- },
- "a47b41735e50f81b": {
-  "s": "valor",
-  "t": "acoes avanco cancer disparam droga estudo nova pulmao summit",
-  "d": "2026-11-30"
- },
- "1fcc71f206c277fe": {
-  "s": "valor",
-  "t": "depender direita extrema permanece poder premie suecia volta",
-  "d": "2026-11-30"
- },
- "edf4658948cdaa06": {
-  "s": "estadao-economia",
-  "t": "carne churrasco convida dopada embaixador fala frances macron sp tarcisio",
-  "d": "2026-11-30"
- },
- "cdde63046b5a5a18": {
-  "s": "estadao-economia",
-  "t": "china crescimento diretor embraer fala mercado pais promissor ve vezes",
-  "d": "2026-11-30"
- },
- "d91c5260f93900c8": {
-  "s": "estadao-economia",
-  "t": "empresas esta guy ia lugar menos perelmuter resultados sucesso todo",
-  "d": "2026-11-30"
- },
- "bf6adf1c16d6df60": {
-  "s": "estadao-economia",
-  "t": "ajuste bruno comprada estar fiscal funchal lideranca pais precisa",
-  "d": "2026-11-30"
- },
- "06207e191e05d7e2": {
-  "s": "estadao-economia",
-  "t": "bitcoin destino desvios fictor foram holding luxo mineradora socios vorcaro",
-  "d": "2026-11-30"
- },
- "32717bfbe0d7d77c": {
-  "s": "estadao-economia",
-  "t": "83 desde divida maior pandemia patamar pib publica subir volta",
-  "d": "2026-11-30"
- },
- "b46969a8d0a29bda": {
-  "s": "estadao-economia",
-  "t": "continua desconfiando fiscais governo mercado pacotes",
-  "d": "2026-11-30"
- },
- "9c8ad15d0aa9d58a": {
-  "s": "estadao-economia",
-  "t": "2027 ano dolar eleva espera inflacao maior mercado projecao",
-  "d": "2026-11-30"
- },
- "03fb5e57a788e182": {
-  "s": "estadao-internacional",
-  "t": "aprova comecar deve entrada forca gaza inicial internacional israel janeiro operacao",
-  "d": "2026-11-30"
- },
- "15afd35b53455f46": {
-  "s": "estadao-internacional",
-  "t": "atinge magnitude mexico sul terremoto",
-  "d": "2026-11-30"
- },
- "5959eceb175f612c": {
-  "s": "estadao-internacional",
-  "t": "comeca crimes declara duterte filipino haia humanidade inocente julgamento",
-  "d": "2026-11-30"
- },
- "781f12a935d33e1a": {
-  "s": "estadao-internacional",
-  "t": "america artificial atraso inteligencia latina",
-  "d": "2026-11-30"
- },
- "bb2dc32ec642c882": {
-  "s": "estadao-internacional",
-  "t": "avalia direita extrema governo integrar lideranca partido renunciar sanchez socialista",
-  "d": "2026-11-30"
- },
- "46d3879e8b75032d": {
-  "s": "estadao-internacional",
-  "t": "acordo eisenkot encerram governo israel negociacoes netanyahu unidade",
-  "d": "2026-11-30"
- },
- "8bb523514cbee7bd": {
-  "s": "estadao-internacional",
-  "t": "china diplomacia enquanto jong-un kim lider norte-coreano restabelecer tenta trump visitara",
-  "d": "2026-11-30"
- },
- "53423a35ec1746f6": {
-  "s": "estadao-internacional",
-  "t": "derrota eleitoral espanha lideranca partido pedro renuncia sanchez socialista",
-  "d": "2026-11-30"
- },
- "803108f26ba163df": {
-  "s": "estadao-brasil",
-  "t": "cai deixa feridos helicoptero interior parana samu tres",
-  "d": "2026-11-30"
- },
- "c349ff39c122c988": {
-  "s": "estadao-brasil",
-  "t": "anvisa aprova diabete dois injetaveis medicamentos novos obesidade quais",
-  "d": "2026-11-30"
- },
- "599e220e39f4024f": {
-  "s": "estadao-brasil",
-  "t": "ajudarem amazonia armadas cobra combate dino forcas governos incendios manda",
-  "d": "2026-11-30"
- },
- "83d43e0d386bdff2": {
-  "s": "estadao-brasil",
-  "t": "beneficios colisao colocam inteligentes oculos privacidade rota",
-  "d": "2026-11-30"
- },
- "63419189deaa3335": {
-  "s": "estadao-brasil",
-  "t": "deve direita espanha formar governo noticia radicais tempo vence",
-  "d": "2026-11-30"
- },
- "8c7e11248b3d3dac": {
-  "s": "folha-tec",
-  "t": "amazon aplicativos desafiar documentos lanca microsoft planilhas",
-  "d": "2026-11-30"
- },
- "a1150f2a0d78ba6f": {
-  "s": "folha-tec",
-  "t": "aperfeicoar aposta capaz corrida google ia liderar setor",
-  "d": "2026-11-30"
- },
- "2d2985987e6de46a": {
-  "s": "folha-tec",
-  "t": "china chips encontrados gigabyte nvidia proibidos rastreia supostamente",
-  "d": "2026-11-30"
- },
- "18b4fad15dcc9164": {
-  "s": "folha-tec",
-  "t": "base dilema eleitoral expoe fazenda lula mercado trabuco",
-  "d": "2026-11-30"
- },
- "44cb03ce2b7a59b1": {
-  "s": "folha-tec",
-  "t": "ceo china chips congresso desconfianca enfrenta espionagem eua nvidia",
-  "d": "2026-11-30"
- },
- "ddd0894381d47f59": {
-  "s": "tecmundo",
-  "t": "amazon apps disputar google ia lanca microsoft produtividade",
-  "d": "2026-11-30"
- },
- "776e0938c4a30557": {
-  "s": "tecmundo",
-  "t": "40 cyber huawei monday off samsung shopee xiaomi",
-  "d": "2026-11-30"
- },
- "8489d44d0457075c": {
-  "s": "tecmundo",
-  "t": "27 9.5 alterar angulo captura copiar fotos ios one permitir ui",
-  "d": "2026-11-30"
- },
- "ee9441fc81784e5c": {
-  "s": "tecmundo",
-  "t": "30 app bradesco instabilidade nesta passa segunda-feira",
-  "d": "2026-11-30"
- },
- "12ea801459fa0d02": {
-  "s": "tecmundo",
-  "t": "agenda congresso ele eua explicar huang ida jensen",
-  "d": "2026-11-30"
- },
- "e62647900d9e8fcf": {
-  "s": "tecmundo",
-  "t": "cyber descontos disponiveis melhores monday quais",
-  "d": "2026-11-30"
- },
- "776b323f148f5b0d": {
-  "s": "bbc-technology",
-  "t": "ai attack burnham carried cyber dwp likely out using",
-  "d": "2026-11-30"
- },
- "369c866a6b218ef0": {
-  "s": "bbc-technology",
-  "t": "appears before congress facing he huang jensen nvidia questions three",
-  "d": "2026-11-30"
- },
- "8d2b68cf7b9204e3": {
-  "s": "agenciabrasil-politica",
-  "t": "2027 coordenar cria governo grupo posse presidencial",
-  "d": "2026-11-30"
- },
- "3b2170492e89b6f3": {
-  "s": "g1-politica",
-  "t": "ato igualdade lula ministra negra ouve pedidos pela racial stf",
-  "d": "2026-11-30"
- },
- "bd3a7508227a956d": {
-  "s": "g1-politica",
-  "t": "agenda economica fala lula mandato mudar patamar quarto tratar",
-  "d": "2026-11-30"
- },
- "2940f2cc413fc8ee": {
-  "s": "g1-politica",
-  "t": "autoriza brasilia condenado enem ex-comandante exercito fazer golpista moraes pela trama",
-  "d": "2026-11-30"
- },
- "b188579e0a17fa66": {
-  "s": "g1-politica",
-  "t": "13 indicia inquerito outras pessoas pf turma vorcaro",
-  "d": "2026-11-30"
- },
- "98c111638e03a660": {
-  "s": "g1-politica",
-  "t": "alcolumbre alessandro apuracao atuacao caso critica master nada presidente senado teremos vieira",
-  "d": "2026-11-30"
- },
- "1031a1fcb2c04255": {
-  "s": "folha-poder",
-  "t": "defendem lideres lula pl remarcada reuniao seja valdemar",
-  "d": "2026-11-30"
- },
- "f136a4ffbe192ae4": {
-  "s": "folha-poder",
-  "t": "durigan encontrara fazenda iniciar ministerio trabuco transicao visitar",
-  "d": "2026-11-30"
- },
- "e351e2c669520fa8": {
-  "s": "folha-poder",
-  "t": "bolsonaro contas defende eleitoral michelle ministerio publico rejeicao senado",
-  "d": "2026-11-30"
- },
- "7c7fdf5bff93700f": {
-  "s": "folha-poder",
-  "t": "evento gritos ignora igualdade lula ministra negra ouve racial stf tema",
-  "d": "2026-11-30"
- },
- "57728c66210a569f": {
-  "s": "folha-poder",
-  "t": "ainda congresso definido divergencias horario lula meio posse presidencial",
-  "d": "2026-11-30"
- },
- "0bc41cf43fe6ecfd": {
-  "s": "folha-poder",
-  "t": "aposta camara candidato fiscal pauta pelo pl presidente",
-  "d": "2026-11-30"
- },
- "0d451a250a97a971": {
-  "s": "folha-poder",
-  "t": "congresso contara cupula eunicio honrarias ir lula presenca quer velorio",
-  "d": "2026-11-30"
- },
- "49d027c09140800f": {
-  "s": "poder360",
-  "t": "15 acao calunia depoe dezembro gilmar moro",
-  "d": "2026-11-30"
- },
- "6c8f059dbbd3adda": {
-  "s": "poder360",
-  "t": "01 568 97 aumenta dolar fechou ibovespa sobe",
-  "d": "2026-11-30"
- },
- "478f866de144c9a4": {
-  "s": "poder360",
-  "t": "apoiar deportacao espanha exige governo imigrantes vox",
-  "d": "2026-11-30"
- },
- "2363376239e78312": {
-  "s": "poder360",
-  "t": "apoio criticas dialogo direita lula mulher pede valdemar",
-  "d": "2026-11-30"
- },
- "bdb0723f18c4756a": {
-  "s": "poder360",
-  "t": "aprova entrada forca gaza internacional israel",
-  "d": "2026-11-30"
- },
- "6ade01f96b35f0a6": {
-  "s": "poder360",
-  "t": "baterias custeio eolicas leilao mudar pedido rejeita stf",
-  "d": "2026-11-30"
- },
- "a8c7b260be6613c6": {
-  "s": "poder360",
-  "t": "abre contratos decoracao inquerito investigar mp natal sp",
-  "d": "2026-11-30"
- },
- "871e36b55b225ccf": {
-  "s": "poder360",
-  "t": "autoriza bolsonaro enem ex-ministro fazer moraes preso",
-  "d": "2026-11-30"
- },
- "3e0419f2b09941e5": {
-  "s": "agenciabrasil-economia",
-  "t": "25 chega divida outubro publica sobe trilhoes",
-  "d": "2026-11-30"
- },
- "0cf7be9899ca5e37": {
-  "s": "agenciabrasil-economia",
-  "t": "assinada brasil caged carteira cria empregos mil outubro",
-  "d": "2026-11-30"
- },
- "7acb781879c5f054": {
-  "s": "agenciabrasil-economia",
-  "t": "acessorio apurar celular energetico inflacao preco vacina",
-  "d": "2026-11-30"
- },
- "126281cee2cb2473": {
-  "s": "g1-economia",
-  "t": "117 ano atinge bi cresce divida federal outubro publica trilhoes",
-  "d": "2026-11-30"
- },
- "da89f6ccd7f99b72": {
-  "s": "g1-economia",
-  "t": "brasil durante empregos geracao governo lula novos outubro pior",
-  "d": "2026-11-30"
- },
- "3db9001e940e8206": {
-  "s": "g1-economia",
-  "t": "atinge baterias captiva cerca chevrolet falha faz incendio mil recall risco suvs",
-  "d": "2026-11-30"
- },
- "d3ce7e8de8cf26d9": {
-  "s": "g1-economia",
-  "t": "56 atencao avanca dados dolar emprego exterior fecha fracos ibovespa sobe",
-  "d": "2026-11-30"
- },
- "8a1d74786a37a409": {
-  "s": "g1-economia",
-  "t": "cenario criou direito ela faculdade mudar negocio negras notou professoras tinha",
-  "d": "2026-11-30"
- },
- "605a92fb212665f7": {
-  "s": "folha-mercado",
-  "t": "2026 abrir ainda cvm investidor mercado pequeno preditivo quer",
-  "d": "2026-11-30"
- },
- "5676cf2f120e88c1": {
-  "s": "folha-mercado",
-  "t": "competentes obedecer",
-  "d": "2026-11-30"
- },
- "7cade95e46465138": {
-  "s": "folha-mercado",
-  "t": "mundo plano precisa previdencia privada todo",
-  "d": "2026-11-30"
- },
- "017758e0062dbea6": {
-  "s": "folha-mercado",
-  "t": "brb caixa captar cobrir discute eventuais manter prejuizos recursos subsidiaria",
-  "d": "2026-11-30"
- },
- "11cfed27eccc2e49": {
-  "s": "folha-mercado",
-  "t": "85 ascenty centers data fecha grande milhoes parceria paulo",
-  "d": "2026-11-30"
- },
- "9d69ac4d310fc9ef": {
-  "s": "folha-mercado",
-  "t": "ano aprobio aumento bi biodiesel brasil diesel economizar us",
-  "d": "2026-11-30"
- },
- "0d1e491dd2cd94fc": {
-  "s": "folha-mercado",
-  "t": "analogo brasileiros casal escravidao manter mulher portugal preso suspeita trabalho",
-  "d": "2026-11-30"
- },
- "0b1598abd88609f6": {
-  "s": "folha-mercado",
-  "t": "ajuda arroz cai campo novembro precos pressao",
-  "d": "2026-11-30"
- },
- "cc0a5e8d5f071202": {
-  "s": "folha-mercado",
-  "t": "1o desta deverao empresas governo informar jornada partir reducao terca",
-  "d": "2026-11-30"
- },
- "73ad4d0dc8923179": {
-  "s": "folha-mercado",
-  "t": "adversarios daniel indicia inquerito nucleo pai pf pressionar turma vorcaro",
-  "d": "2026-11-30"
- },
- "6e3dc8f1e072c0b2": {
-  "s": "infomoney",
-  "t": "2o agora ano desafios fez ibovespa melhor mes roteiro ter virada",
-  "d": "2026-11-30"
- },
- "63983d67957b88ba": {
-  "s": "infomoney",
-  "t": "62 escala fim jornada lojas testa",
-  "d": "2026-11-30"
- },
- "3264c6435f8c66b5": {
-  "s": "infomoney",
-  "t": "55m aporta energetica fundo investimento neoenergia startups transicao",
-  "d": "2026-11-30"
- },
- "92a8185bc7fe99aa": {
-  "s": "infomoney",
-  "t": "2026 black bomba consoles desafia eletronicos friday gta queda vendas",
-  "d": "2026-11-30"
- },
- "0fc758382443feb0": {
-  "s": "infomoney",
-  "t": "alphabet broadcom compra correcao fim indica morgan semicondutores ve",
-  "d": "2026-11-30"
- },
- "bb78ada4eb98faba": {
-  "s": "infomoney",
-  "t": "20 encerra fecha novembro perdas petroleo queda sessao volatil",
-  "d": "2026-11-30"
- },
- "0d77e58a11f76710": {
-  "s": "infomoney",
-  "t": "black concentram fiserv friday maior parte supermercados transacoes",
-  "d": "2026-11-30"
- },
- "97e1f8d83d90c9b5": {
-  "s": "infomoney",
-  "t": "cair dados dis efeito emprego influencia sob taxas trabuco voltam",
-  "d": "2026-11-30"
- },
- "8ea91c1e471f1771": {
-  "s": "g1-mundo",
-  "t": "angeles antes evacuacao intensa los moradores preparam tempestade",
-  "d": "2026-11-30"
- },
- "ad34730f66443930": {
-  "s": "g1-mundo",
-  "t": "agente arrasta eua fora homem ice mercado pimenta spray usa",
-  "d": "2026-11-30"
- },
- "a443290d10557951": {
-  "s": "g1-mundo",
-  "t": "arvore branca casa durante falha holografica inauguracao melania natal trump",
-  "d": "2026-11-30"
- },
- "7525a5eb4338723c": {
-  "s": "g1-mundo",
-  "t": "acusacao aumento estonia fecha fronteira russia sabotagem tensoes",
-  "d": "2026-11-30"
- },
- "b2e7e2012b99200a": {
-  "s": "g1-mundo",
-  "t": "eisenkot estao formar governo israel negociacoes netanyahu rompidas",
-  "d": "2026-11-30"
- },
- "14bbafe4d08481da": {
-  "s": "g1-mundo",
-  "t": "afirma agencia atacar deve estavel governo ira israel pais tenha trump",
-  "d": "2026-11-30"
- },
- "d972dcca71e51771": {
-  "s": "g1-mundo",
-  "t": "alto cobrara direita espanha extrema fortalece levar poder pp preco vox",
-  "d": "2026-11-30"
- },
- "68a9eb2d10da975b": {
-  "s": "g1-mundo",
-  "t": "belgica china panda recebe vindo zoologico",
-  "d": "2026-11-30"
- },
- "03e13d990ad983a7": {
-  "s": "g1-mundo",
-  "t": "corina direita eleicoes espanha extrema lider machado maria nobel parabeniza paz resultado",
-  "d": "2026-11-30"
- },
- "0bafe9cb934630ea": {
-  "s": "g1-mundo",
-  "t": "direita entrada espanha governo mudar radical razoes vitoria",
-  "d": "2026-11-30"
- },
- "2093d6c2cccb70a6": {
-  "s": "folha-mundo",
-  "t": "dias eisenkot fim formar governo israel negociacoes netanyahu prazo rompe sete",
-  "d": "2026-11-30"
- },
- "8c0f5e47a2a2f967": {
-  "s": "folha-mundo",
-  "t": "afeganistao documentos jornal mulheres nomes proibe provincia taliba uso",
-  "d": "2026-11-30"
- },
- "09d999f5a0dbaa1f": {
-  "s": "folha-mundo",
-  "t": "impasse meses primeiro-ministro reeleito suecia tres",
-  "d": "2026-11-30"
- },
- "3ea96e5f6a06c563": {
-  "s": "bbc-brasil",
-  "t": "cogumelo descoberto estudante eua magico psicodelico sombrio",
-  "d": "2026-11-30"
- },
- "235a2df3652b0e51": {
-  "s": "bbc-brasil",
-  "t": "antiga brasileiro casamento familia imperial nobre plebeia principe sacudiu tradicoes",
-  "d": "2026-11-30"
- },
- "5dbc0870759c5982": {
-  "s": "folha-cotidiano",
-  "t": "cidade corpos desovados dobram homicidios onda outubro sp vias",
-  "d": "2026-11-30"
- },
- "7ac03769118547f8": {
-  "s": "folha-cotidiano",
-  "t": "amazonas ar aulas fumaca mantem piora qualidade queimadas suspensas",
-  "d": "2026-11-30"
- },
- "baeb5cc78a5cfd81": {
-  "s": "folha-cotidiano",
-  "t": "absolve acusados condenado deles estupro homem irma irmaos juri matar pelo",
-  "d": "2026-11-30"
- },
- "df591260e4dd636d": {
-  "s": "folha-cotidiano",
-  "t": "cai helicoptero hospitais levadas norte parana pessoas samu tres",
-  "d": "2026-11-30"
- },
- "2b3779537bb6b2d5": {
-  "s": "folha-cotidiano",
-  "t": "alegria estadios estudios levou mortes santos torcedora-simbolo",
-  "d": "2026-11-30"
- },
- "0cd76b198d7bfcca": {
-  "s": "folha-cotidiano",
-  "t": "alerta amazonia garimpo humano leva onu ouro trafico",
-  "d": "2026-11-30"
- },
- "9d86524eb9b0a514": {
-  "s": "folha-cotidiano",
-  "t": "30 chuva nebulosidade paulo previsao rapida segunda-feira",
-  "d": "2026-11-30"
- },
- "aa18341c4ea4084e": {
-  "s": "folha-cotidiano",
-  "t": "8.499 armas controle identifica lula mortos nome pendencias tcu",
-  "d": "2026-11-30"
- },
- "8729fbf7e56cf1ef": {
-  "s": "folha-cotidiano",
-  "t": "cirio cuidados fumaca leva queimadas reforcar santarem",
-  "d": "2026-11-30"
- },
- "180fca360b404a19": {
-  "s": "tecnoblog",
-  "t": "bloqueado celular consultar esta imei ou roubado saber",
-  "d": "2026-11-30"
- },
- "65498b7663e795ac": {
-  "s": "tecnoblog",
-  "t": "cai cyber galaxy lte magalu metade monday preco quase watch",
-  "d": "2026-11-30"
- },
- "01018cf5ff98a32c": {
-  "s": "tecnoblog",
-  "t": "apontam bugs calar codigo desenvolvedor ias linux remove",
-  "d": "2026-11-30"
- },
- "c08a7aa3283b500e": {
-  "s": "tecnoblog",
-  "t": "cyber fold monday motorola preco razr recorde segue tb",
-  "d": "2026-11-30"
- },
- "65e41950b29e15db": {
-  "s": "tecnoblog",
-  "t": "claude desenvolvedores gastam gemini pela primeira vez",
-  "d": "2026-11-30"
- },
- "e352aca1c531e3e7": {
-  "s": "tecnoblog",
-  "t": "ai apple fecha jornais levar noticias parcerias siri",
-  "d": "2026-11-30"
- },
- "949861285325a90c": {
-  "s": "tecnoblog",
-  "t": "humanoide janeiro lancar primeiro robo samsung",
-  "d": "2026-11-30"
- },
- "7d6d4b11d0122d3b": {
-  "s": "tecnoblog",
-  "t": "baratinho cyber exclusivo ficar galaxy monday prime volta watch",
-  "d": "2026-11-30"
- },
- "56ed04547c658dca": {
-  "s": "openai-news",
-  "t": "agentic enterprise netomi unlocks web",
-  "d": "2026-11-30"
- },
- "42e75c4eeacc3a39": {
-  "s": "openai-news",
-  "t": "control future must people remain",
-  "d": "2026-11-30"
- },
- "e1c113cf7eac76ad": {
-  "s": "openai-news",
-  "t": "biz builds businesses coach cyber dots small smart",
-  "d": "2026-11-30"
- },
- "bfe2889e22dfdeff": {
-  "s": "google-ai-blog",
-  "t": "agents engineering reshaping software",
-  "d": "2026-11-30"
- },
- "3f01dd2ef14acfcd": {
-  "s": "mit-tech-review-ai",
-  "t": "ai crack has helped math problem",
-  "d": "2026-11-30"
- },
- "75b8ecfe3cd0ba82": {
-  "s": "ars-technica-ai",
-  "t": "agents ai amazon another productivity shot software takes time",
-  "d": "2026-11-30"
- },
- "5e96a7c737304ab8": {
-  "s": "techcrunch-ai",
-  "t": "ai anthropic call details echoes minus openai pace",
-  "d": "2026-11-30"
- },
- "c8cabeee555b2f5a": {
-  "s": "techcrunch-ai",
-  "t": "cracked future historical latest model mystery openai warning",
-  "d": "2026-11-30"
- },
- "55ddde73d91cda0e": {
-  "s": "techcrunch-ai",
-  "t": "ai-native amazon challenge docs google launches microsoft sheets slides",
-  "d": "2026-11-30"
- },
- "35f50b75a4d27ed8": {
-  "s": "camara-noticias",
-  "t": "alimentacao aprova comissao escolar fiscal proposta retirar teto",
-  "d": "2026-11-30"
- },
- "02f098f89e8e6373": {
-  "s": "camara-noticias",
-  "t": "alunos aprova basica comissao educacao limites publica turma",
-  "d": "2026-11-30"
- },
- "ed11d2299eb1d0c3": {
-  "s": "camara-noticias",
-  "t": "aprova comissao criterios gratificacoes imposto isentar professores renda",
-  "d": "2026-11-30"
- },
- "daff3c3a9def792d": {
-  "s": "camara-noticias",
-  "t": "comissao debate federal financas receita reforma regulamentacao tributaria",
-  "d": "2026-11-30"
- },
- "d00805251cb9fbc6": {
-  "s": "camara-noticias",
-  "t": "campanha canceres conscientizacao cria ginecologicos lei sancionada",
-  "d": "2026-11-30"
- },
- "c26fb34fdc230602": {
-  "s": "estadao-politica",
-  "t": "aumento cleitinho criticas divida minas rebate zema",
-  "d": "2026-11-30"
- },
- "ce6939f576671aac": {
-  "s": "estadao-politica",
-  "t": "11 cunhado indicia inquerito pai pf turma vorcaro",
-  "d": "2026-11-30"
- },
- "ef5abf287c0ce0e5": {
-  "s": "estadao-politica",
-  "t": "articula bancada camara conversa encontro futuro lider ministro pt trabuco",
-  "d": "2026-11-30"
- },
- "9bc9a0f11d101c4e": {
-  "s": "estadao-politica",
-  "t": "adia camara comissao maioridade parecer penal quarta-feira reducao votacao",
-  "d": "2026-11-30"
- },
- "195b03c8c1e1803e": {
-  "s": "estadao-politica",
-  "t": "100 acordo demissao deputada eleitores firma incentivou lula mil mpt rio",
-  "d": "2026-11-30"
- },
- "62c06d496327ae2f": {
-  "s": "estadao-politica",
-  "t": "anima decisao defesa hattem imunidade julgamento parlamentar stf van zanin",
-  "d": "2026-11-30"
- },
- "7931360d0c8bf4b5": {
-  "s": "estadao-politica",
-  "t": "alckmin conversar elogia fazenda lula pl presidente querer seguranca trabuco",
-  "d": "2026-11-30"
- },
- "1f5d81b3bb28b8c4": {
-  "s": "estadao-politica",
-  "t": "cerimonia coordenadora janja lula nomeia posse",
-  "d": "2026-11-30"
- },
- "a185bf2427bd248b": {
-  "s": "cnn-brasil",
-  "t": "ajuste analise aposta dobra farias fiscal lindbergh",
-  "d": "2026-11-30"
- },
- "8e19713a1a3b261a": {
-  "s": "cnn-brasil",
-  "t": "era grupo ilegal mandante monitoramento pf turma vorcaro",
-  "d": "2026-11-30"
- },
- "f38b6ca34e439a78": {
-  "s": "cnn-brasil",
-  "t": "corporacao dados interno pf policial recebia sistema vorcaro",
-  "d": "2026-11-30"
- },
- "0cb7e6919a7374c3": {
-  "s": "cnn-brasil",
-  "t": "admirados cnn money premios prime time vencem",
-  "d": "2026-11-30"
- },
- "f7027aca775c626a": {
-  "s": "cnn-brasil",
-  "t": "antissemitismo conib foco novo poe presidente seguranca",
-  "d": "2026-11-30"
- },
- "83233c2658769a6f": {
-  "s": "cnn-brasil",
-  "t": "190 brasil chatgpt compras conversas crescem quase",
-  "d": "2026-11-30"
- },
- "38216b4911ee084b": {
-  "s": "cnn-brasil",
-  "t": "alto bitcoin cai demanda etfs fraca institucional juro saida",
-  "d": "2026-11-30"
- },
- "1cd139e957b46851": {
-  "s": "cnn-brasil",
-  "t": "amplia fecha novembro perdas petroleo queda sessao volatil",
-  "d": "2026-11-30"
- },
- "d679cff56faed544": {
-  "s": "cnn-brasil",
-  "t": "cancelados dino flavio manter moraes passaportes segue vota",
-  "d": "2026-11-30"
- },
- "9cf0d07f4827dfba": {
-  "s": "cnn-brasil",
-  "t": "bancada deve maioridade orientar penal pt reducao votar",
-  "d": "2026-11-30"
- },
- "fbc7042c385aa149": {
-  "s": "cnn-brasil",
-  "t": "armas ba faccoes oito operacao presos trafico",
-  "d": "2026-11-30"
- },
- "87fe43b67136b8bc": {
-  "s": "cnn-brasil",
-  "t": "estonia fecha fronteira moscou russia sabotagem suposta",
-  "d": "2026-11-30"
- },
- "41e81003aae8c911": {
-  "s": "cnn-brasil",
-  "t": "analise dao duro eleicoes espanha esquerda europeia golpe pequena",
-  "d": "2026-11-30"
- },
- "e54c1417b3bbff80": {
-  "s": "cnn-brasil",
-  "t": "atribui desaceleracao elevados empregos geracao juros marinho",
-  "d": "2026-11-30"
- },
- "2d835b643a9548cf": {
-  "s": "cnn-brasil",
-  "t": "agenda defesa durante grita lula mulher negra plateia stf",
-  "d": "2026-11-30"
- },
- "6b0e5d2196d37493": {
-  "s": "veja",
-  "t": "ainda dolar fazenda ibovespa olho subir trabuco valoriza volta",
-  "d": "2026-11-30"
- },
- "58f3ddca6cd9243d": {
-  "s": "veja",
-  "t": "casa convoca corina exterior machado maria milhoes venezuelanos voltar",
-  "d": "2026-11-30"
- },
- "8860e5a8464898ee": {
-  "s": "veja",
-  "t": "aguas dancantes espetaculo ganhara luzes metropolitana musical regiao rio",
-  "d": "2026-11-30"
- },
- "9e0a7b4da1606d62": {
-  "s": "veja",
-  "t": "advogado amigo flavio janones queixa-crime rejeita toffoli",
-  "d": "2026-11-30"
- },
- "657afcce48db72cb": {
-  "s": "veja",
-  "t": "bolsonaro desafio jair lula pragmaticos radicais tourear",
-  "d": "2026-11-30"
- },
- "f6e0665c170c06a6": {
-  "s": "veja",
-  "t": "aborto lei mantem polonia presidente proibicao projetos quase total veta",
-  "d": "2026-11-30"
- },
- "9e196ead366fc945": {
-  "s": "veja",
-  "t": "aponta cargo diretores estreia financeiros levantamento maioria novos",
-  "d": "2026-11-30"
- },
- "cd327c12c8a172f8": {
-  "s": "veja",
-  "t": "autoriza defesa enem ex-ministro moraes prisao realizar",
-  "d": "2026-11-30"
- },
- "292550b5aed52f2f": {
-  "s": "veja",
-  "t": "2026 criacao desacelera empregos formais outubro pior resultado",
-  "d": "2026-11-30"
- },
- "00959d7d43ba04e0": {
-  "s": "veja",
-  "t": "alexandre ciencia conquistado grande imperio mostra novo parecer ter",
-  "d": "2026-11-30"
- },
- "0ffeb172a7c1e3f4": {
-  "s": "cartacapital",
-  "t": "cobrado durante evento lula ministra negra planalto stf",
-  "d": "2026-11-30"
- },
- "c326c5b5ddc68887": {
-  "s": "cartacapital",
-  "t": "2027 assumir brilhante camara deve primo ustra vaga",
-  "d": "2026-11-30"
- },
- "1cc85a6ffa98c4d9": {
-  "s": "cartacapital",
-  "t": "centrao esplanada lula nomes",
-  "d": "2026-11-30"
- },
- "e3cc6de275e986a1": {
-  "s": "cartacapital",
-  "t": "avanca calunia gilmar mendes moro passos processo proximos stf",
-  "d": "2026-11-30"
- },
- "c6b4591b5e8bac45": {
-  "s": "cartacapital",
-  "t": "coordenadora janja lula posse sera",
-  "d": "2026-11-30"
- },
- "4d2a101c89bb7a61": {
-  "s": "exame",
-  "t": "cientista condicionar espanha governo grande politico vencedor vox",
-  "d": "2026-11-30"
- },
- "83da7853fa629c36": {
-  "s": "exame",
-  "t": "calvicie chineses cientistas criam eletrico minoxidil pente supera testes",
-  "d": "2026-11-30"
- },
- "0df835a203f0a5ae": {
-  "s": "exame",
-  "t": "10 admirados ano dois economia eleita exame jornalistas negocios revista top",
-  "d": "2026-11-30"
- },
- "94f420270e7ffd22": {
-  "s": "exame",
-  "t": "50 custam depois disponiveis idosos quais quanto sus tomar vacinas",
-  "d": "2026-11-30"
- },
- "61abe731dd386093": {
-  "s": "exame",
-  "t": "56 alivio bc deu dolar leilao mes novembro sobe termina",
-  "d": "2026-11-30"
- },
- "b7e9f50c34ca6975": {
-  "s": "exame",
-  "t": "biologica idade mede pena testes valem",
-  "d": "2026-11-30"
- },
- "455779a0037d1ac8": {
-  "s": "exame",
-  "t": "acelera cerebral envelhecimento hormonal menopausa papel reposicao",
-  "d": "2026-11-30"
- },
- "603c2206da81bf41": {
-  "s": "exame",
-  "t": "articulacoes ciencia colageno funciona pele tomar",
-  "d": "2026-11-30"
- },
- "2f25d8f3f3aa3b4b": {
-  "s": "exame",
-  "t": "bang big dao einstein expoem limite particulas pistas teoria ultrarrapidas",
-  "d": "2026-11-30"
- },
- "26d32fa7b81bb185": {
-  "s": "exame",
-  "t": "app assinatura cancela desinstalar fazer google play",
-  "d": "2026-11-30"
- },
- "dbc21242b128dc32": {
-  "s": "moneytimes",
-  "t": "ativo brasileiro fecha mercado mes modo novembro qual rali rendeu semanas tensao",
-  "d": "2026-11-30"
- },
- "f627d8c78241b001": {
-  "s": "moneytimes",
-  "t": "agro fator mapa peca-chave secretario segundo virada",
-  "d": "2026-11-30"
- },
- "7ab8308cbda11970": {
-  "s": "moneytimes",
-  "t": "11 cunhado indicia inquerito pai pf turma vorcaro",
-  "d": "2026-11-30"
- },
- "713c00698e9c95a1": {
-  "s": "moneytimes",
-  "t": "altas encerra mensais petroleo quatro quebra sequencia vermelho",
-  "d": "2026-11-30"
- },
- "51dd6a85f03c2e04": {
-  "s": "moneytimes",
-  "t": "2027 acai acessorio calculo celular energetico ibge inflacao muda partir segundo",
-  "d": "2026-11-30"
- },
- "525aa30b770f3408": {
-  "s": "moneytimes",
-  "t": "alta dolar euforia externa fecha meio pressao trabuco",
-  "d": "2026-11-30"
- },
- "51c8c7ee5ebc162b": {
-  "s": "rfi-brasil",
-  "t": "1o dezembro dia franca mobilizacao novo prepara protestos reajustes salariais",
-  "d": "2026-11-30"
- },
- "a4931feabc718bbd": {
-  "s": "rfi-brasil",
-  "t": "abastece bangladesh global industria moda paralisacoes producao retoma semanas",
-  "d": "2026-11-30"
- },
- "08305be91498d104": {
-  "s": "rfi-brasil",
-  "t": "apologia condenada eurodeputada franco-palestina hassan prisao rima terrorismo",
-  "d": "2026-11-30"
- },
- "37c97dc90444eb9b": {
-  "s": "rfi-brasil",
-  "t": "comando deixa derrota espanha esquerda pedro psoe sanchez urnas",
-  "d": "2026-11-30"
- },
- "f6d107f8dfd867e6": {
-  "s": "rfi-brasil",
-  "t": "crimes declara duterte historico humanidade inocente julgamento tpi",
-  "d": "2026-11-30"
- },
- "a9a8c9fef8cdf265": {
-  "s": "rfi-brasil",
-  "t": "comemoram conservadores espanha lideres mundiais pp reagem saida sanchez vitoria",
-  "d": "2026-11-30"
- },
- "eb205a979971ccfc": {
-  "s": "dw-brasil",
-  "t": "aponta coracao estudo regenera",
-  "d": "2026-11-30"
- },
- "3afcfb431bfb33d1": {
-  "s": "dw-brasil",
-  "t": "cronica detentos europa libera lidar prisoes superlotacao",
-  "d": "2026-11-30"
- },
- "94c62d42feb4441e": {
-  "s": "dw-brasil",
-  "t": "brasil deixa el esperar marca meses nino onde proximos",
-  "d": "2026-11-30"
- },
- "fa3678f355af4289": {
-  "s": "dw-brasil",
-  "t": "alemanha aumento devido enfeites incendios natal registra",
-  "d": "2026-11-30"
- },
- "d52db88f6f02da52": {
-  "s": "dw-brasil",
-  "t": "anos cinco mantem nega paris pena prisao recurso sarkozy tribunal",
-  "d": "2026-11-30"
- },
- "dad0caeda9d43db5": {
-  "s": "dw-brasil",
-  "t": "alemanha cordao debate flexibilizam liberais reacendem sanitario ultradireita",
-  "d": "2026-11-30"
- },
- "10802a76ad129c83": {
-  "s": "folha-ciencia",
-  "t": "abalam erros facanhas ia matematicos passou simples",
-  "d": "2026-11-30"
- },
- "eab66c83f84f286e": {
-  "s": "folha-ciencia",
-  "t": "astronauta chines espacial estacao primeiro terra tiangong visitar volta",
-  "d": "2026-11-30"
- },
- "91bcb02cac5f4a06": {
-  "s": "folha-saude",
-  "t": "aborto acesso lei liberaliza polonia presidente veta",
-  "d": "2026-11-30"
- },
- "36ae5410e3240878": {
-  "s": "folha-saude",
-  "t": "anvisa aprova avancado cancer medicamento novo pulmao tratar",
-  "d": "2026-11-30"
- },
- "952b5a654976dcd1": {
-  "s": "folha-saude",
-  "t": "determina dor quem tamanho",
-  "d": "2026-11-30"
- },
- "d328ce21d37f7f0c": {
-  "s": "folha-saude",
-  "t": "coluna deve evitar manter movimentos saudavel voce",
-  "d": "2026-11-30"
- },
- "20f29fef87b014e2": {
-  "s": "olhar-digital",
-  "t": "ccxp26 espada estande leva mestra nintendo ocarina replica time",
-  "d": "2026-11-30"
- },
- "54313932b565a59e": {
-  "s": "olhar-digital",
-  "t": "99 app chega competir eletrica frota sp uber",
-  "d": "2026-11-30"
- },
- "e6a77ad6e927fa88": {
-  "s": "olhar-digital",
-  "t": "brasileira encontrou entrou guinness inferno jupiter lua nasa",
-  "d": "2026-11-30"
- },
- "316945b04e294870": {
-  "s": "olhar-digital",
-  "t": "alemanha bancos conseguiu criptografia ia investiga quebrar rumor usada",
-  "d": "2026-11-30"
- },
- "bd1bba6a86a1da21": {
-  "s": "olhar-digital",
-  "t": "10 29 alien ben chama dezembro evento fire free jogo omnitrix traz",
-  "d": "2026-11-30"
- },
- "53bef37236b13eb5": {
-  "s": "olhar-digital",
-  "t": "15 aposta blf62ap brastemp collection eclipse espaco lava-loucas servicos sofisticacao tecnologia",
-  "d": "2026-11-30"
- },
- "fd40d34ad0ba776b": {
-  "s": "olhar-digital",
-  "t": "china exportacao pernas relacionadas restringe robos tecnologias",
-  "d": "2026-11-30"
- },
- "16df8fef2ca1157c": {
-  "s": "olhar-digital",
-  "t": "500 cada ceu delas existe foto historia livro reune tras",
-  "d": "2026-11-30"
- },
- "cb082219857eb3e1": {
-  "s": "olhar-digital",
-  "t": "brasil foguete lancado motores sistemas sul-coreano testa voo",
-  "d": "2026-11-30"
- },
- "6561dde97c869b49": {
-  "s": "olhar-digital",
-  "t": "bate dead gta historico jogadores pc recorde red redemption steam",
-  "d": "2026-11-30"
- },
- "5fc8b72d06d134fd": {
-  "s": "canaltech",
-  "t": "2026 63 milhoes serie soma visualizacoes youtube",
-  "d": "2026-11-30"
- },
- "0b1154bc4d66f519": {
-  "s": "canaltech",
-  "t": "acusada adobe distribuir livros nvidia piratas repassa-los torrent via",
-  "d": "2026-11-30"
- },
- "bdfb80d28ef5ed66": {
-  "s": "canaltech",
-  "t": "2027 apple confirma duradouro espionagem retorno thriller tv",
-  "d": "2026-11-30"
- },
- "956d44227c1ea4b6": {
-  "s": "canaltech",
-  "t": "apoiar apple combate hiv lanca produtos vermelhos",
-  "d": "2026-11-30"
- },
- "1dd816f05ae6010e": {
-  "s": "canaltech",
-  "t": "5g chamadas libera muda pelo regioes tres vivo voz",
-  "d": "2026-11-30"
- },
- "d41d89bc2d7da405": {
-  "s": "canaltech",
-  "t": "android derreter emulador faz gta pc quase tablet teste",
-  "d": "2026-11-30"
- },
- "408cb429bd6764be": {
-  "s": "the-verge",
-  "t": "ai board breached college data help sat taker test was",
-  "d": "2026-11-30"
- },
- "2f68d80f9f70ad18": {
-  "s": "the-verge",
-  "t": "cyber deals get less monday these vinyl",
-  "d": "2026-11-30"
- },
- "b41ad0bf9bab7de3": {
-  "s": "the-verge",
-  "t": "30 favorite govee lamps more my off percent than today",
-  "d": "2026-11-30"
- },
- "eee9eda9b8f7077c": {
-  "s": "the-verge",
-  "t": "allegedly apple countersues openai secrets stealing trade",
-  "d": "2026-11-30"
- },
- "b53b8cb96fa713e8": {
-  "s": "the-verge",
-  "t": "50 console cyber monday nintendo off switch",
-  "d": "2026-11-30"
- },
- "379be78e89acb752": {
-  "s": "wired-ai",
-  "t": "anthropic break but could didn encryption pose post-quantum probably relax threat",
-  "d": "2026-11-30"
- },
- "4f493638030da4ce": {
-  "s": "space-com",
-  "t": "899 achievement canon cyber ever finest huge monday off technical",
-  "d": "2026-11-30"
- },
- "43a5378d42be3b3f": {
-  "s": "space-com",
-  "t": "could europa icy life like moons solar system there",
-  "d": "2026-11-30"
- },
- "efe22d185e63e05a": {
-  "s": "space-com",
-  "t": "attack bases evidence has iran military spacex starlink us used",
-  "d": "2026-11-30"
- },
- "714d74f44a3d9486": {
-  "s": "space-com",
-  "t": "ace combat corporations future grim offers space surrendering warfare warning",
-  "d": "2026-11-30"
- },
- "0945c4a7984dcb29": {
-  "s": "space-com",
-  "t": "2024 beginners best cyber great lowest monday price since smart telescope versatility",
-  "d": "2026-11-30"
- },
- "f00ff1c45155accc": {
-  "s": "universe-today",
-  "t": "dark dwarfs earth jupiter matter searching sun trapped white",
-  "d": "2026-11-30"
- },
- "ff02f414947f7e30": {
-  "s": "the-robot-report",
-  "t": "feedback humanoids more need position than",
-  "d": "2026-11-30"
- },
- "48a1a03cba515974": {
-  "s": "the-robot-report",
-  "t": "america build faster help nuclear reactors robots",
-  "d": "2026-11-30"
- },
- "558f85529ac094c3": {
-  "s": "oglobo",
-  "t": "defende fachin interesses magistratura medida ministros revisao salarios stf transcende",
-  "d": "2026-11-30"
- },
- "64f82b7d32c5eb5c": {
-  "s": "oglobo",
-  "t": "bolsonaro cancelados contato flavio maioria manter passaportes proibicao stf tomaz willer",
-  "d": "2026-11-30"
- },
- "750f4ffb5589e9f3": {
-  "s": "oglobo",
-  "t": "apresenta defende eleicao ex-ministro governo paes parecer rio segundo stf tse turno",
-  "d": "2026-11-30"
- },
- "fdfbdca5dc6c9128": {
-  "s": "oglobo",
-  "t": "15 barco carregado chamas cilindros cinco colombia deixa explosao feridos gas mortos mostram videos",
-  "d": "2026-11-30"
- },
- "cfdadae3c909c38f": {
-  "s": "oglobo",
-  "t": "cepa comecam congo ebola pelo pior rd responsavel surto testadas vacinas",
-  "d": "2026-11-30"
- },
- "761c16730dc2ebee": {
-  "s": "oglobo",
-  "t": "belo calculo cuiaba entra horizonte ipca paulo perde peso rio ultrapassa",
-  "d": "2026-11-30"
- },
- "26d53357c5ea4080": {
-  "s": "oglobo",
-  "t": "ajuste camara deve discutida fiscal governo lider nova planalto proposta reuniao",
-  "d": "2026-11-30"
- },
- "e0357d587b3ee3f7": {
-  "s": "oglobo",
-  "t": "afirma camara defende distorcida lider lula motivacao pl reuniao rivais valdemar",
-  "d": "2026-11-30"
- },
- "27b8a3bda8140109": {
-  "s": "oglobo",
-  "t": "abuso combate deflagra federal infantil operacoes pernambuco policia sexual",
-  "d": "2026-11-30"
- },
- "b9573db24724d379": {
-  "s": "oglobo",
-  "t": "campanha canceres flor focada ginecologicos lei setembro vira",
-  "d": "2026-11-30"
- },
- "e3842e1672b6a8ab": {
-  "s": "oglobo",
-  "t": "conversaram durigan fazenda fim meio semana telefone trabuco transicao",
-  "d": "2026-11-30"
- },
- "3155196dd4415954": {
-  "s": "oglobo",
-  "t": "batalhao bolsonaro defesa enem ex-ministro exercito fazer libera moraes prova",
-  "d": "2026-11-30"
- },
- "d1dab4c3e04d9c11": {
-  "s": "valor",
-  "t": "ativos bolsas encerram ia impulsionadas mas novembro ny queda sobem",
-  "d": "2026-11-30"
- },
- "8457f9f29366b9ac": {
-  "s": "valor",
-  "t": "cobrado evento ignora igualdade indicar lula mulher negra protesto racial stf",
-  "d": "2026-11-30"
- },
- "1c51f812609fee99": {
-  "s": "valor",
-  "t": "baterias cautelar custeio leilao medida nega regra zanin",
-  "d": "2026-11-30"
- },
- "40dcc0dff0ea2dba": {
-  "s": "valor",
-  "t": "caged cortes firme futuros juros perspectiva queda reforcar selic",
-  "d": "2026-11-30"
- },
- "2c1c3b92d730dd44": {
-  "s": "valor",
-  "t": "10 audiencia bc camara dezembro marca regras stablecoins",
-  "d": "2026-11-30"
- },
- "6365219c2f04c783": {
-  "s": "valor",
-  "t": "agora atrativas avaliam debentures estao gestores incentivadas",
-  "d": "2026-11-30"
- },
- "622807e73a8d7a58": {
-  "s": "valor",
-  "t": "30 alta boticario estrategia natal projeta proximidade reforca regional vendas",
-  "d": "2026-11-30"
- },
- "237ad28c8fee8635": {
-  "s": "valor",
-  "t": "adverso avanca caged dia dolar exterior fim fraco mes ptax quase",
-  "d": "2026-11-30"
- },
- "424b2e02c7080940": {
-  "s": "valor",
-  "t": "conciliar confirma defende discussao fachin fiscal ministros reajuste valorizacao",
-  "d": "2026-11-30"
- },
- "a6930da95dcbfa9b": {
-  "s": "valor",
-  "t": "black decepciona friday melhor mes on-line semana",
-  "d": "2026-11-30"
- },
- "2089314f829d7c94": {
-  "s": "estadao-economia",
-  "t": "aproveitamento climaticas combater medidas mudancas navios rejeitos vale velas",
-  "d": "2026-11-30"
- },
- "036c9f149752ff10": {
-  "s": "estadao-economia",
-  "t": "2020 brasil desde formal gera mes mil outubro pior resultado trabalho vagas",
-  "d": "2026-11-30"
- },
- "5938e5ca01120115": {
-  "s": "estadao-economia",
-  "t": "avalia brb caixa investidor operacoes possivel quais quatro tipos",
-  "d": "2026-11-30"
- },
- "63755e77eb84ad03": {
-  "s": "estadao-economia",
-  "t": "alem butique compra confirma edificio nubank patria predio rio sede",
-  "d": "2026-11-30"
- },
- "f68cca8f83997bf2": {
-  "s": "estadao-economia",
-  "t": "anuncio biblia brb cita crise funcionarios le libertacao meio presidente",
-  "d": "2026-11-30"
- },
- "60f98c50c7d57424": {
-  "s": "estadao-economia",
-  "t": "30 brb crise definitiva dezembro master novo prazo presidente resolucao",
-  "d": "2026-11-30"
- },
- "383e44ce8842e55e": {
-  "s": "estadao-economia",
-  "t": "ampliam brasil mobilidade prevencao seguranca tecnologia",
-  "d": "2026-11-30"
- },
- "de4685da7b506dfd": {
-  "s": "estadao-economia",
-  "t": "capitais empresas faria fazenda ipos lima mercado preparam trabuco volta",
-  "d": "2026-11-30"
- },
- "239bfc69e5c147ca": {
-  "s": "estadao-internacional",
-  "t": "agentes arrastam eua fora homem ice supermercado",
-  "d": "2026-11-30"
- },
- "f263db81a4af92a9": {
-  "s": "estadao-internacional",
-  "t": "ameacas brasileira denunciar dia ex-namorado facadas morta policia portugal",
-  "d": "2026-11-30"
- },
- "86a55d63c3b80881": {
-  "s": "estadao-internacional",
-  "t": "dois impasse meses primeiro-ministro reeleito suecia",
-  "d": "2026-11-30"
- },
- "ab008cc53624f0e9": {
-  "s": "estadao-internacional",
-  "t": "avaliar dirigentes eleicoes espanha partido resultado reune sanchez socialista",
-  "d": "2026-11-30"
- },
- "c8bb7ad4a47a2443": {
-  "s": "estadao-internacional",
-  "t": "ameaca capacidade conter convivencia crises futuras geopoliticas jovens menos",
-  "d": "2026-11-30"
- },
- "2137424c3786e10b": {
-  "s": "estadao-internacional",
-  "t": "alasca alerta aleutas atinge ilhas magnitude suspenso terremoto tsunami",
-  "d": "2026-11-30"
- },
- "60e3b439de44c489": {
-  "s": "estadao-internacional",
-  "t": "bombardeiam embarcacao estreito eua instalava iraniana minas ormuz",
-  "d": "2026-11-30"
- },
- "2ae176b5a9578332": {
-  "s": "estadao-brasil",
-  "t": "conhecia homem indiciado juiz prato restaurante rs tipico xenofobia",
-  "d": "2026-11-30"
- },
- "dac6b090815b222d": {
-  "s": "estadao-brasil",
-  "t": "62 alvo conta delegacia erro ficou homem injustamente preso processos",
-  "d": "2026-11-30"
- },
- "a4270cdd22a1e589": {
-  "s": "estadao-brasil",
-  "t": "22 anos brasileiros forcado jovem manter pastores portugal presos suspeitos trabalho",
-  "d": "2026-11-30"
- },
- "e901cfef02b0dfcf": {
-  "s": "estadao-brasil",
-  "t": "helicoptero parana queda quem sobreviventes",
-  "d": "2026-11-30"
- },
- "4a27912b255e551c": {
-  "s": "tecmundo",
-  "t": "ano fim games melhores neste notebooks opcoes presentear trabalho",
-  "d": "2026-11-30"
- },
- "6e66b143a3fc095f": {
-  "s": "tecmundo",
-  "t": "app area brasil ganha hospedagens pelo reservar restaurantes tiktok",
-  "d": "2026-11-30"
- },
- "5b4c232434474fd1": {
-  "s": "tecmundo",
-  "t": "30 apresenta chatgpt instabilidade nesta segunda-feira",
-  "d": "2026-11-30"
- },
- "ccd57b6ed420ce7e": {
-  "s": "tecmundo",
-  "t": "bethesda dia elder foco momento nisso scrolls sentinel todo trabalhamos",
-  "d": "2026-11-30"
- },
- "a4d1f334c34abbfe": {
-  "s": "tecmundo",
-  "t": "120 atualizacao bugs correcao ganha gta melhorias notas update",
-  "d": "2026-11-30"
- },
- "02e4a0f6a63e21d7": {
-  "s": "tecmundo",
-  "t": "abandonar chip futuro lpddr6 memorias qualcomm",
-  "d": "2026-11-30"
- },
  "4fd995950eff8d76": {
   "s": "agenciabrasil-politica",
   "t": "alckmin comandar ministerio publica seguranca",
@@ -105348,5 +102033,920 @@
   "s": "bbc-technology",
   "t": "500m agrees child owner pay safety settlement snapchat up us",
   "d": "2026-12-30"
+ },
+ "0d6f908d896f29bc": {
+  "s": "agenciabrasil-politica",
+  "t": "buscara internacional lula marina nivel posto silva",
+  "d": "2026-12-31"
+ },
+ "64ab67127dc33017": {
+  "s": "agenciabrasil-politica",
+  "t": "21 anuncia completa compor lista lula ministerio nomes",
+  "d": "2026-12-31"
+ },
+ "2ccc8cd53cb1bc9a": {
+  "s": "g1-politica",
+  "t": "cansada cansei concordar estou ficar fora governo lula marina novo rebate seria viver",
+  "d": "2026-12-31"
+ },
+ "123822bdd78386f1": {
+  "s": "g1-politica",
+  "t": "18 lula mandato ministerio mulheres novo presenca reduz",
+  "d": "2026-12-31"
+ },
+ "57d31c552b03e134": {
+  "s": "g1-politica",
+  "t": "autoridade climatica conversou criar deixa ex-ministra falar fora governo lula marina silva volta",
+  "d": "2026-12-31"
+ },
+ "e41931a27f402d6a": {
+  "s": "g1-politica",
+  "t": "170 confirmaram delegacoes estrangeiras janja lula posse presenca",
+  "d": "2026-12-31"
+ },
+ "4786b38fce4e7814": {
+  "s": "g1-politica",
+  "t": "capacidade estados historia impressionante inventar lula unidos",
+  "d": "2026-12-31"
+ },
+ "cf8bd25c7c018446": {
+  "s": "g1-politica",
+  "t": "anuncia direitos freixo humanos lula marcelo ministro proximo sera",
+  "d": "2026-12-31"
+ },
+ "75a8c0a4afad05bd": {
+  "s": "g1-politica",
+  "t": "acidente baba filho goleiro lancha mar policia pulou relatam salvar santos tentar testemunhas",
+  "d": "2026-12-31"
+ },
+ "0693579a5b1b7df6": {
+  "s": "folha-poder",
+  "t": "amigo desconfianca fundador jato justica lava lula ministro oposicao prerro sera stf",
+  "d": "2026-12-31"
+ },
+ "d3c508a1824a0318": {
+  "s": "folha-poder",
+  "t": "apesar bancada mantera ministros oposicao republicanos senado",
+  "d": "2026-12-31"
+ },
+ "6f3baf42e952cbba": {
+  "s": "folha-poder",
+  "t": "amigo assume especialistas fogo fonteles mec piaui riscos trocar vencer",
+  "d": "2026-12-31"
+ },
+ "bbecb69370eebc3e": {
+  "s": "folha-poder",
+  "t": "aliados anuncio cansada certeza esteja ficaria fora governo marina nega so teve",
+  "d": "2026-12-31"
+ },
+ "a2e9beb1b956678b": {
+  "s": "folha-poder",
+  "t": "anteriores bolsonaro coerente decisao especialistas moraes pena posicoes",
+  "d": "2026-12-31"
+ },
+ "c2d7d69f9fa3feec": {
+  "s": "folha-poder",
+  "t": "amplia lula mandato mas ministerios mulheres numero presenca quarto reduz",
+  "d": "2026-12-31"
+ },
+ "a105c50610cc67fd": {
+  "s": "folha-poder",
+  "t": "desgastada dirigentes ficar fora governo lula psol rede relacao",
+  "d": "2026-12-31"
+ },
+ "db6acc1db42aace0": {
+  "s": "folha-poder",
+  "t": "25 apoiaram bate centrao lula ministerios participacao partidos recorde",
+  "d": "2026-12-31"
+ },
+ "5b6ca06617a537fa": {
+  "s": "folha-poder",
+  "t": "anti-lula defendidas ele governo lindbergh novo pessoa politicas prosperar vao",
+  "d": "2026-12-31"
+ },
+ "0d80a72c8347fe93": {
+  "s": "folha-poder",
+  "t": "comandar escolhe exercito forca lula numero",
+  "d": "2026-12-31"
+ },
+ "5e92149031bee9ef": {
+  "s": "poder360",
+  "t": "14 acumulam bilhoes estatais novembro rombo",
+  "d": "2026-12-31"
+ },
+ "d5633575af4a54bd": {
+  "s": "poder360",
+  "t": "chamar chefe desculpa humanos ia meta retardados",
+  "d": "2026-12-31"
+ },
+ "55db75d54b40e30c": {
+  "s": "poder360",
+  "t": "atribuir bobagem chama demissoes fim marinho",
+  "d": "2026-12-31"
+ },
+ "eef98d2de91429e5": {
+  "s": "poder360",
+  "t": "4o amplia esplanada lula mandato mas ministras numero reduz",
+  "d": "2026-12-31"
+ },
+ "3778abe8ad02b12d": {
+  "s": "poder360",
+  "t": "celebrar chope fim live lula pede",
+  "d": "2026-12-31"
+ },
+ "5f2136d1c3e2faf8": {
+  "s": "poder360",
+  "t": "2021 83 atinge brasil bruta desde divida maior nivel pib",
+  "d": "2026-12-31"
+ },
+ "ec5df5ce15d36909": {
+  "s": "poder360",
+  "t": "brasileiro fosse impeachment lula sofreria trump",
+  "d": "2026-12-31"
+ },
+ "cece5e95c154fdf0": {
+  "s": "poder360",
+  "t": "16 41 governo lula ministros nordestinos novo",
+  "d": "2026-12-31"
+ },
+ "86785f27b3677ba7": {
+  "s": "agenciabrasil-economia",
+  "t": "10 aeronaves alerta brasil eua prejudica tarifa",
+  "d": "2026-12-31"
+ },
+ "5a863d5415ee8a3e": {
+  "s": "agenciabrasil-economia",
+  "t": "bilhao continua mega mp nova premio vale virada",
+  "d": "2026-12-31"
+ },
+ "21557a53da2f7130": {
+  "s": "g1-economia",
+  "t": "10 47 acordo acucar bilhoes divida fecha grupo pao reduz uniao",
+  "d": "2026-12-31"
+ },
+ "af84f704b3cbc541": {
+  "s": "folha-mercado",
+  "t": "2026 alto baixas bitcoin desempenho fixa juro maiores melhor ouro renda",
+  "d": "2026-12-31"
+ },
+ "e99468238a210506": {
+  "s": "folha-mercado",
+  "t": "2027 aereas apertada combustivel companhias devem dolar margem pressao ter",
+  "d": "2026-12-31"
+ },
+ "17ed231e10e25b35": {
+  "s": "folha-mercado",
+  "t": "administrativa area estados governo levar ministerios modelo nucleo quer unifica",
+  "d": "2026-12-31"
+ },
+ "8a4be4a2f07ce021": {
+  "s": "folha-mercado",
+  "t": "972 aereas companhia credito governo linha milhoes preve socorrer",
+  "d": "2026-12-31"
+ },
+ "dc2a57a9641c068e": {
+  "s": "folha-mercado",
+  "t": "2027 certo dar",
+  "d": "2026-12-31"
+ },
+ "e8b01e18471466a4": {
+  "s": "folha-mercado",
+  "t": "ajuste bi fachin fiscal mecanismo pec precatorios recorre suspende",
+  "d": "2026-12-31"
+ },
+ "bf4136776c604cde": {
+  "s": "folha-mercado",
+  "t": "bruno confirma governo lula ministerio moretti permanencia planejamento",
+  "d": "2026-12-31"
+ },
+ "9a4a1bf585394111": {
+  "s": "folha-mercado",
+  "t": "2027 25 autoriza bi credito estados freio governo indica lula municipios so",
+  "d": "2026-12-31"
+ },
+ "8f35d5e27cc96104": {
+  "s": "folha-mercado",
+  "t": "afasta antecipa cimentos csn divida execucao recursos risco steinbruch venda",
+  "d": "2026-12-31"
+ },
+ "548200b959bd2f16": {
+  "s": "folha-mercado",
+  "t": "5x2 alta bares cardapio demissoes precos relatam restaurantes",
+  "d": "2026-12-31"
+ },
+ "6f63523e006ced2c": {
+  "s": "infomoney",
+  "t": "1385 30 concurso confira dia nesta quarta-feira resultado sorte sorteado",
+  "d": "2026-12-31"
+ },
+ "a70ae3d3c29b8cd7": {
+  "s": "infomoney",
+  "t": "10 2026 acoes ibovespa subiram",
+  "d": "2026-12-31"
+ },
+ "be0e2b7a54420430": {
+  "s": "infomoney",
+  "t": "ambiente indicado jorge lula meio ministerio quem viana",
+  "d": "2026-12-31"
+ },
+ "eccc8b4bc32efdb5": {
+  "s": "infomoney",
+  "t": "2026 40 acoes ano baixa caem confira destaques ibovespa",
+  "d": "2026-12-31"
+ },
+ "b9c07a63a6518185": {
+  "s": "infomoney",
+  "t": "2027 35 bi braskem credito marco petrobras prorroga",
+  "d": "2026-12-31"
+ },
+ "061be9704748b839": {
+  "s": "infomoney",
+  "t": "aereas bi cmn companhias credito define linha regras",
+  "d": "2026-12-31"
+ },
+ "e29563ba9086cfce": {
+  "s": "infomoney",
+  "t": "10 14 acoes caem destaques dezembro ibovespa mes so sobem",
+  "d": "2026-12-31"
+ },
+ "eb0cd6a638ca498c": {
+  "s": "agenciabrasil-internacional",
+  "t": "aliados apoio ataque cuba latino-americanos reune trump",
+  "d": "2026-12-31"
+ },
+ "e27a38b2c8597e19": {
+  "s": "g1-mundo",
+  "t": "ataques avalia grandes ira jornal nova rodada trump",
+  "d": "2026-12-31"
+ },
+ "310e895ffcdc1859": {
+  "s": "g1-mundo",
+  "t": "autoridade brasil guterres internacionais meio moral onu saida tensoes",
+  "d": "2026-12-31"
+ },
+ "9d86e648d18ce0d6": {
+  "s": "g1-mundo",
+  "t": "ataque causados cuba danos estatal eua mostra tv",
+  "d": "2026-12-31"
+ },
+ "c65fd7d6a1ce5230": {
+  "s": "g1-mundo",
+  "t": "bukele comunismo cuba eliminar hemisferio lado livre milei ocidental promete trump",
+  "d": "2026-12-31"
+ },
+ "8c1de009e07f3805": {
+  "s": "g1-mundo",
+  "t": "ansiedade ataque cubanos eua futuro ilha medo relatam",
+  "d": "2026-12-31"
+ },
+ "87b01ec107088272": {
+  "s": "g1-mundo",
+  "t": "220 ano antes bombardeio deixa mineiros novo presos russo tregua ucrania",
+  "d": "2026-12-31"
+ },
+ "d1b0808b8e512712": {
+  "s": "g1-mundo",
+  "t": "atacar consequencias cuba direito eua internacional podem quais trump violaram",
+  "d": "2026-12-31"
+ },
+ "755ba5119f2aeb98": {
+  "s": "g1-mundo",
+  "t": "alemanha causada derrubou explosao matou morador predio sido ter",
+  "d": "2026-12-31"
+ },
+ "b6b14959ba1494b6": {
+  "s": "g1-mundo",
+  "t": "atacar autorizacao congresso cuba eua lei trump",
+  "d": "2026-12-31"
+ },
+ "7518597b24864c8d": {
+  "s": "g1-mundo",
+  "t": "ano ataques matam novo russos sete tregua ucrania vesperas",
+  "d": "2026-12-31"
+ },
+ "7f403affc0cf1e66": {
+  "s": "folha-mundo",
+  "t": "2026 ano digerir entender este folha indicam jornalistas ler mundo ouvir ver",
+  "d": "2026-12-31"
+ },
+ "58a9e46c34d226ac": {
+  "s": "folha-mundo",
+  "t": "abriga deixar hotel israel netanyahu novo oficial premie recusa residencia",
+  "d": "2026-12-31"
+ },
+ "2ce63e6d28975371": {
+  "s": "folha-mundo",
+  "t": "ainda cuba depende destino eleitoral eua politica",
+  "d": "2026-12-31"
+ },
+ "4f25b063650450c1": {
+  "s": "folha-mundo",
+  "t": "ataque cuba eua justificar lula mente trump",
+  "d": "2026-12-31"
+ },
+ "58eccde37d00846b": {
+  "s": "folha-mundo",
+  "t": "2026 4.400 desapareceram maritimas menos migrantes morreram onu ou rotas seis",
+  "d": "2026-12-31"
+ },
+ "6c41af8b7c93a78e": {
+  "s": "folha-mundo",
+  "t": "ataques cuba imediatos jornal novos pretende realizar trump",
+  "d": "2026-12-31"
+ },
+ "6162f5ebf9ea5906": {
+  "s": "bbc-brasil",
+  "t": "camilo escolhas fonteles haddad lula mas ministerios pecas posicionam sucessao",
+  "d": "2026-12-31"
+ },
+ "dff71d39f47e960a": {
+  "s": "folha-cotidiano",
+  "t": "2026 conhecimentos folha quiz teste",
+  "d": "2026-12-31"
+ },
+ "57cd7e769af6bad2": {
+  "s": "folha-cotidiano",
+  "t": "acidentes chuvas decorrentes dois grande morrem rio sul",
+  "d": "2026-12-31"
+ },
+ "668b81e948852c8c": {
+  "s": "folha-cotidiano",
+  "t": "bombeiros gravida jovem mal parana passar pelos pico resgatada",
+  "d": "2026-12-31"
+ },
+ "be62869a977d26a2": {
+  "s": "folha-cotidiano",
+  "t": "agua colete diogenes entrar goleiro lamenta lula morte pede salva-vidas uso",
+  "d": "2026-12-31"
+ },
+ "027aac295433f7ed": {
+  "s": "folha-cotidiano",
+  "t": "condutor diogenes eu goleiro lancha mulher pedidos resgatar supliquei vitimas",
+  "d": "2026-12-31"
+ },
+ "4ab9d44c63aad711": {
+  "s": "folha-cotidiano",
+  "t": "cemiterio chorao diogenes estao onde pele santos sepultado sera zito",
+  "d": "2026-12-31"
+ },
+ "8f66d413e0e5f0fb": {
+  "s": "folha-cotidiano",
+  "t": "bombeiros buscas buzios camera goleiro mergulhadores santos termica usam",
+  "d": "2026-12-31"
+ },
+ "0eb64301bbae8c44": {
+  "s": "folha-cotidiano",
+  "t": "anos bh clube esquina exaltasamba pampulha reveillon seis tributo volta",
+  "d": "2026-12-31"
+ },
+ "e7d8bf412a7e46fa": {
+  "s": "folha-cotidiano",
+  "t": "acidente buzios deixou goleiro mortos quatro rj santos vitimas",
+  "d": "2026-12-31"
+ },
+ "475b9a3e60955edc": {
+  "s": "folha-cotidiano",
+  "t": "buzios goleiro inclinando lancha mar mostra santos",
+  "d": "2026-12-31"
+ },
+ "c23964cba5526b44": {
+  "s": "camara-noticias",
+  "t": "destinados escolas estados internet lei prazo prorroga publicas recursos usarem",
+  "d": "2026-12-31"
+ },
+ "8d70f9bdef971b2b": {
+  "s": "camara-noticias",
+  "t": "2030 bndes incentivo inovacao lei pelo prorroga",
+  "d": "2026-12-31"
+ },
+ "17c258d7b772b6ba": {
+  "s": "camara-noticias",
+  "t": "animal capital nacional parana proteina recebe titulo toledo",
+  "d": "2026-12-31"
+ },
+ "7fb71f6b42bac55b": {
+  "s": "camara-noticias",
+  "t": "1995 500 concede copa feminina futebol jogadoras lei mil premio selecao",
+  "d": "2026-12-31"
+ },
+ "caea9b205074d485": {
+  "s": "camara-noticias",
+  "t": "cordao deficiencias devera distribuir girassois identificar ocultas pessoas sus",
+  "d": "2026-12-31"
+ },
+ "0499d0c725e0b717": {
+  "s": "estadao-politica",
+  "t": "bolsonaro flavio manter marinho moraes pede pena presidencia senado votos",
+  "d": "2026-12-31"
+ },
+ "3442e9d1b039a5b9": {
+  "s": "estadao-politica",
+  "t": "contribuicao faturamento lei lula plataformas sanciona streaming vetos",
+  "d": "2026-12-31"
+ },
+ "6d90603e8d1626dc": {
+  "s": "estadao-politica",
+  "t": "brasil crise cubana qual tamanho",
+  "d": "2026-12-31"
+ },
+ "b934f5c72fa9cb63": {
+  "s": "estadao-politica",
+  "t": "ano bolsonaro irmaos michelle novo pede receber stf",
+  "d": "2026-12-31"
+ },
+ "deab3ca8072e8c02": {
+  "s": "estadao-politica",
+  "t": "48h federal gravar informe justica lula posse quem roger show uniao waters",
+  "d": "2026-12-31"
+ },
+ "55bcea1281bbf3a7": {
+  "s": "estadao-politica",
+  "t": "41 abre centro completa espaco esplanada lula ministros partidos recorde",
+  "d": "2026-12-31"
+ },
+ "51ffd0d129b0d5a2": {
+  "s": "estadao-politica",
+  "t": "agentes ameacas atos evitar lula mobiliza pais pf posse todo violentos",
+  "d": "2026-12-31"
+ },
+ "46998063a21ceecf": {
+  "s": "cnn-brasil",
+  "t": "alegre cancela deixam dois festa grande mortos porto reveillon rio sul temporais",
+  "d": "2026-12-31"
+ },
+ "6d7ee682f902db48": {
+  "s": "cnn-brasil",
+  "t": "ambiente cansada deseja discorda estar fala jorge lula marina meio ministerio silva sorte viana",
+  "d": "2026-12-31"
+ },
+ "5a5203e5f0b33bf1": {
+  "s": "cnn-brasil",
+  "t": "abandonou amigo ano conheceu deixou depois dupla jovem local mesmo montanha quase resgatada trilha",
+  "d": "2026-12-31"
+ },
+ "6f18457f96bbf364": {
+  "s": "cnn-brasil",
+  "t": "fogo lancha litoral norte pega sebastiao sp",
+  "d": "2026-12-31"
+ },
+ "077c24b5703c14fe": {
+  "s": "cnn-brasil",
+  "t": "autoridades discutir ira passos proximos relacao reune trump",
+  "d": "2026-12-31"
+ },
+ "fb208747d89d04bc": {
+  "s": "cnn-brasil",
+  "t": "conversas cubano diplomata havana momento nega neste washington",
+  "d": "2026-12-31"
+ },
+ "f1ed96eff8a5969c": {
+  "s": "cnn-brasil",
+  "t": "atinge comunidade incendio paulo prudente vila",
+  "d": "2026-12-31"
+ },
+ "fb8ea689858c265e": {
+  "s": "cnn-brasil",
+  "t": "afetam aviacao brasileira calor cancelado caso fazer onda temporais voo",
+  "d": "2026-12-31"
+ },
+ "4c06582a47c9acd5": {
+  "s": "cnn-brasil",
+  "t": "casa cmn faixa financiamento juros minha reduz vida",
+  "d": "2026-12-31"
+ },
+ "88b830ee7671a26a": {
+  "s": "cnn-brasil",
+  "t": "1o diogenes goleiro santos sera sexta-feira velorio vinicius",
+  "d": "2026-12-31"
+ },
+ "10e10ce1d1736fc8": {
+  "s": "cnn-brasil",
+  "t": "60 banho improprias litoral paulo praias quase reveillon",
+  "d": "2026-12-31"
+ },
+ "2801d91fe49c7166": {
+  "s": "cnn-brasil",
+  "t": "37 85 anos atinge bate calor cidade dezembro durante el maior nino paulo quase recorde temperatura",
+  "d": "2026-12-31"
+ },
+ "4355fc71b4ff3218": {
+  "s": "cnn-brasil",
+  "t": "chamara conversar ela faca internacional lula marina quer representacao silva",
+  "d": "2026-12-31"
+ },
+ "e062765438e5b7c1": {
+  "s": "cnn-brasil",
+  "t": "cargo esplanada fonteles governadores ministro outros pela rafael relembre trocaram",
+  "d": "2026-12-31"
+ },
+ "e748fbcacd6d11b1": {
+  "s": "cnn-brasil",
+  "t": "11 centrao comando empodera entrega lula mandato mdb ministerios partidos quarto quatro",
+  "d": "2026-12-31"
+ },
+ "b945db57f1a3da49": {
+  "s": "veja",
+  "t": "benjamin entregar israel netanyahu oficial recusa residencia sucessor",
+  "d": "2026-12-31"
+ },
+ "8b39808791cd9d4c": {
+  "s": "veja",
+  "t": "anos aposentadoria cada cinco cria descontos idade imposto ir proposta renda",
+  "d": "2026-12-31"
+ },
+ "255661064f1a0e54": {
+  "s": "veja",
+  "t": "compor escalao escolheu lula mandato mulheres primeiro quantas quarto",
+  "d": "2026-12-31"
+ },
+ "4031d5cb0eca64c9": {
+  "s": "veja",
+  "t": "cita criticar guerras invasoes lula mentiras mundo pelo putin trump",
+  "d": "2026-12-31"
+ },
+ "3424c91798255dee": {
+  "s": "veja",
+  "t": "agradecimento enfrentou lula ministro nota novo pt resistencia",
+  "d": "2026-12-31"
+ },
+ "ae64918d74c86701": {
+  "s": "veja",
+  "t": "anuncia campos fonteles freixo governo joao lula ministros proximo",
+  "d": "2026-12-31"
+ },
+ "b6e0cef93afd5776": {
+  "s": "veja",
+  "t": "2026 encerra fixa ibovespa investimento perde poupanca renda rentavel",
+  "d": "2026-12-31"
+ },
+ "354c01c54bb4aa44": {
+  "s": "veja",
+  "t": "anuncia lula mandato ministros nomes quarto todos",
+  "d": "2026-12-31"
+ },
+ "a81d4d29f947550c": {
+  "s": "cartacapital",
+  "t": "claro dominar energia especialista fontes interesse trump",
+  "d": "2026-12-31"
+ },
+ "bceb718a083067b6": {
+  "s": "exame",
+  "t": "crescer empresas imprevistos preparam reconstruir retomar superar",
+  "d": "2026-12-31"
+ },
+ "1e7960da77123af6": {
+  "s": "exame",
+  "t": "11 18 centrao ficou governo lula menos ministerios mulheres novo pt",
+  "d": "2026-12-31"
+ },
+ "9fb842d20275bfc4": {
+  "s": "exame",
+  "t": "2027 brasil continental litoral nascer praia primeiro rj sol ter",
+  "d": "2026-12-31"
+ },
+ "9ff5eff1aaef6843": {
+  "s": "exame",
+  "t": "bem-estar economia farmaceutica industria maior quase quatro vezes",
+  "d": "2026-12-31"
+ },
+ "e0b358f1976a1b20": {
+  "s": "exame",
+  "t": "2027 aponta emagrecer forca ganhar metas pesquisa saude supera",
+  "d": "2026-12-31"
+ },
+ "fffcbc272c9d1324": {
+  "s": "exame",
+  "t": "advocacia artificial enter inteligencia limite sistema startup testou",
+  "d": "2026-12-31"
+ },
+ "b20ee1ffcc3d6211": {
+  "s": "exame",
+  "t": "alta coisa conversando digitar estao ia passado profissionais virou voz",
+  "d": "2026-12-31"
+ },
+ "31e74d8ed67615c4": {
+  "s": "moneytimes",
+  "t": "antecipacao autoriza beneficiados bi estados fachin pagamento precatorios",
+  "d": "2026-12-31"
+ },
+ "1fbb4a3840e9faff": {
+  "s": "moneytimes",
+  "t": "533 ano bilhoes bolsa dia estrangeiros gringos milhoes sacam saldo",
+  "d": "2026-12-31"
+ },
+ "f2bc87efec2e66fb": {
+  "s": "moneytimes",
+  "t": "2027 calculo caro imposto iptu paulo prefeitura reajusta",
+  "d": "2026-12-31"
+ },
+ "edd8a0cc7c0fa528": {
+  "s": "moneytimes",
+  "t": "casa cmn confira contemplada faixa juros minha parte reduz vida",
+  "d": "2026-12-31"
+ },
+ "9c1267effcf7e860": {
+  "s": "moneytimes",
+  "t": "2027 35 acordo bilhoes braskem credito marco petrobras prorroga",
+  "d": "2026-12-31"
+ },
+ "4864f5ecc2644294": {
+  "s": "moneytimes",
+  "t": "acoes ajustar brasileira jcp oferta operacao relacao santander troca",
+  "d": "2026-12-31"
+ },
+ "29eb37669c384b61": {
+  "s": "rfi-brasil",
+  "t": "america cuba diplomatica divisao encontro expoe florida latina politica relacao trump",
+  "d": "2026-12-31"
+ },
+ "33310800891b87df": {
+  "s": "olhar-digital",
+  "t": "eua justica lei libera menores recursos redes restringe sociais viciantes",
+  "d": "2026-12-31"
+ },
+ "68f97f561115b4ff": {
+  "s": "olhar-digital",
+  "t": "2027 chefe controle envolvendo fora grave ia incidente microsoft preve",
+  "d": "2026-12-31"
+ },
+ "bd364eea54eef6ed": {
+  "s": "olhar-digital",
+  "t": "alertam algoritmos criptografia digital eua identificam riscos seguranca vulneraveis",
+  "d": "2026-12-31"
+ },
+ "cce7e7209f6652fd": {
+  "s": "olhar-digital",
+  "t": "carro chineses eletrico enfrentar novo resgata rivais up volkswagen",
+  "d": "2026-12-31"
+ },
+ "d212428d73180f6f": {
+  "s": "olhar-digital",
+  "t": "12 30 3867 concurso ganhadores hoje lotofacil numeros quarta resultado",
+  "d": "2026-12-31"
+ },
+ "abac1bd56106542f": {
+  "s": "olhar-digital",
+  "t": "12 30 7199 concurso ganhadores hoje numeros quarta quina resultado",
+  "d": "2026-12-31"
+ },
+ "44e1c11ac1c815f7": {
+  "s": "canaltech",
+  "t": "96 chinesa conheca gb geforce gpu mtt nova radeon rival s180 vram",
+  "d": "2026-12-31"
+ },
+ "7061e2cd553abbd5": {
+  "s": "canaltech",
+  "t": "conteudo cortado dlcs gta investigam jogadores possiveis prever",
+  "d": "2026-12-31"
+ },
+ "3e6eaa4bdcc197f9": {
+  "s": "canaltech",
+  "t": "2026 indie jogos lancados melhores",
+  "d": "2026-12-31"
+ },
+ "c9d42b6b7f3bf574": {
+  "s": "canaltech",
+  "t": "2027 dawn heaven janeiro jogos lancamentos stranger than until",
+  "d": "2026-12-31"
+ },
+ "9c6c03070566e42f": {
+  "s": "canaltech",
+  "t": "800 formato honor magic novo tela v7 vazam",
+  "d": "2026-12-31"
+ },
+ "54576a774018dab4": {
+  "s": "canaltech",
+  "t": "assalto data fernando ganha meirelles netflix pattinson thriller",
+  "d": "2026-12-31"
+ },
+ "ff3f8826e91c8ff7": {
+  "s": "the-verge",
+  "t": "archive epa just online plug pull won yet",
+  "d": "2026-12-31"
+ },
+ "8bdb1672010fe749": {
+  "s": "universe-today",
+  "t": "clouds factories icy light organic titan turns uv",
+  "d": "2026-12-31"
+ },
+ "1d1528018bb5baef": {
+  "s": "g1-principal",
+  "t": "19 41 comandados governo lula ministerios novo pelo pt sendo tera",
+  "d": "2026-12-31"
+ },
+ "65d555d476e44199": {
+  "s": "g1-principal",
+  "t": "bilhao estados ganhadores mega numeros nunca sorteados tiveram virada",
+  "d": "2026-12-31"
+ },
+ "b505f07810b4a300": {
+  "s": "g1-principal",
+  "t": "acidente baba buzios condenados diario filho goleiro golpista jn lancha mae moraes morre nega penas reducao resumao rj santos trama",
+  "d": "2026-12-31"
+ },
+ "f462dcffcffc9239": {
+  "s": "g1-principal",
+  "t": "16 acabar anos brasileiro corridas descalco destaque gari jejum prova silvestre tenta venceu",
+  "d": "2026-12-31"
+ },
+ "f58acf7fcefd31ed": {
+  "s": "g1-principal",
+  "t": "ataque congresso cuba envia eua explicacoes militar trump",
+  "d": "2026-12-31"
+ },
+ "715c23432ed9b96a": {
+  "s": "g1-principal",
+  "t": "11 2026 bate bilhoes chega deficit estatais federais janeiro novembro recorde",
+  "d": "2026-12-31"
+ },
+ "ca9e58315e5ae66d": {
+  "s": "g1-principal",
+  "t": "ar-condicionado calor extremo hospitais nem pacientes sofrem sp ventilador",
+  "d": "2026-12-31"
+ },
+ "7acda74d12bbd097": {
+  "s": "g1-principal",
+  "t": "23 aposentadoria condenado golpista mil perde silvinei trama vasques",
+  "d": "2026-12-31"
+ },
+ "54fe469a188a2b4a": {
+  "s": "g1-principal",
+  "t": "25 bolsonaro condenados dosimetria golpista lei moraes nega outros pela pena reduzir trama",
+  "d": "2026-12-31"
+ },
+ "43194fdcb4e2b95d": {
+  "s": "g1-principal",
+  "t": "cancela faz festa fumaca prefeitura queimadas reveillon santarem",
+  "d": "2026-12-31"
+ },
+ "798415d43faf96e4": {
+  "s": "g1-principal",
+  "t": "agua aneel apagoes calor deixam extremo falhas investiga luz meio moradores rio",
+  "d": "2026-12-31"
+ },
+ "c2250fe0eaeb2484": {
+  "s": "g1-principal",
+  "t": "acidente corpo encontrado goleiro lancha morreram outros rj santos tambem",
+  "d": "2026-12-31"
+ },
+ "0bcf74fda1a7f5ef": {
+  "s": "oglobo",
+  "t": "afirma anthropic ciberataque codigo dia evitou google roubo",
+  "d": "2026-12-31"
+ },
+ "7ed56f885137f83e": {
+  "s": "oglobo",
+  "t": "ambiental cansada causa esta lula lutar marina pela rebate",
+  "d": "2026-12-31"
+ },
+ "bf34d97f01084c2a": {
+  "s": "oglobo",
+  "t": "abril adia checagem credito desmatamento governo grandes propriedades rural",
+  "d": "2026-12-31"
+ },
+ "08f3ebbe26dcbc9b": {
+  "s": "oglobo",
+  "t": "972 aereas define empresa governo liberar milhoes regras socorro",
+  "d": "2026-12-31"
+ },
+ "e573183bbbb1ec1d": {
+  "s": "oglobo",
+  "t": "bilhao fachin governo pagamento pedido precatorios suspende",
+  "d": "2026-12-31"
+ },
+ "d77c4f381b716218": {
+  "s": "oglobo",
+  "t": "brb clientes ocorrencia pix prejuizo seguranca suspende tiveram",
+  "d": "2026-12-31"
+ },
+ "99efa9f4830d7a87": {
+  "s": "oglobo",
+  "t": "avaliam bolsonaro caminhos contestar decisao defesa dosimetria ha juristas lei mas moraes respaldo",
+  "d": "2026-12-31"
+ },
+ "9fd27b7752c111d1": {
+  "s": "oglobo",
+  "t": "cansada conversa deve ela estar governo lula marina ministra nenhuma teve volta",
+  "d": "2026-12-31"
+ },
+ "5b8e6b751003135d": {
+  "s": "oglobo",
+  "t": "africa america cubanos devolvidos enviarao eua ilha manda-los ou outros paises podem sul vamos",
+  "d": "2026-12-31"
+ },
+ "fb3b592108ee2b8a": {
+  "s": "oglobo",
+  "t": "basicas caxias cestas decide decidir faz gasta maranhao ou prefeitura sera show verba votacao",
+  "d": "2026-12-31"
+ },
+ "1b417628926c21db": {
+  "s": "oglobo",
+  "t": "amplia centrao cria empodera espaco esplanada lula mandato pt quarto recorde",
+  "d": "2026-12-31"
+ },
+ "6be70afb451fba14": {
+  "s": "oglobo",
+  "t": "acusa ameacas ataque cuba inventar justificar lula mentira mundo sob trump viver",
+  "d": "2026-12-31"
+ },
+ "ed68313428a31bd5": {
+  "s": "valor",
+  "t": "cansar causa lula marina resposta viver",
+  "d": "2026-12-31"
+ },
+ "19479b2a14c0e75c": {
+  "s": "valor",
+  "t": "ajuste base bi fachin fiscal pacote precatorios previsao suspende",
+  "d": "2026-12-31"
+ },
+ "0301a58cc8d102d9": {
+  "s": "valor",
+  "t": "alianca centrao esta governo indicar lula ministros rompida votar",
+  "d": "2026-12-31"
+ },
+ "4adbc50b8f34bddc": {
+  "s": "valor",
+  "t": "arcabouco assume blindagem cajado esporte fiscal ministerio pacote pec relator",
+  "d": "2026-12-31"
+ },
+ "038e5063fcc93b86": {
+  "s": "valor",
+  "t": "apoiou bolsonaro eleicao flavio futuro integracao lucas ministro pedro",
+  "d": "2026-12-31"
+ },
+ "7a8aa27b6ff96e21": {
+  "s": "valor",
+  "t": "analise fachada fica futuro grife marina ou",
+  "d": "2026-12-31"
+ },
+ "2730783d3430d51a": {
+  "s": "valor",
+  "t": "ambientalista capital estreia faltou jorge marina ministerio politico pragmatico viana vies",
+  "d": "2026-12-31"
+ },
+ "6892319c47b5663a": {
+  "s": "valor",
+  "t": "aguinaldo economica equipe indicado mdic produtivo proximo ribeiro setor",
+  "d": "2026-12-31"
+ },
+ "6550fa07142dcd04": {
+  "s": "valor",
+  "t": "agradece agu lula messias permanencia rejeitado stf",
+  "d": "2026-12-31"
+ },
+ "9cb63e52bc66d4e1": {
+  "s": "valor",
+  "t": "bonificacoes educacao fonteles gestao marcam resultado",
+  "d": "2026-12-31"
+ },
+ "93a711c777d8a96f": {
+  "s": "estadao-economia",
+  "t": "972 aereas companhias define financiamentos governo milhoes regras sera teto",
+  "d": "2026-12-31"
+ },
+ "c2506b6e9a4ce6aa": {
+  "s": "estadao-economia",
+  "t": "agricultura construir defende ministro missao novo pasta pontes produtor voz",
+  "d": "2026-12-31"
+ },
+ "29177800a62f4969": {
+  "s": "estadao-economia",
+  "t": "bancos conclui divida pancadaria portobello renegociacao",
+  "d": "2026-12-31"
+ },
+ "3d96fa92a094f6e3": {
+  "s": "estadao-economia",
+  "t": "alta icatu individual mira ofensiva reforca renda seguro vida",
+  "d": "2026-12-31"
+ },
+ "0643149d43b9332c": {
+  "s": "estadao-economia",
+  "t": "agricultura deputado domingos futuro ministro neto produtor quem rural",
+  "d": "2026-12-31"
+ },
+ "51cf586b8618e27a": {
+  "s": "estadao-internacional",
+  "t": "apresentada atacar chama convencer cuba eua justificativa lula mentira pelos quem tentar",
+  "d": "2026-12-31"
+ },
+ "62543a25669911e8": {
+  "s": "estadao-brasil",
+  "t": "apartamento encontrados estudante joao medicina medico mortos pessoa",
+  "d": "2026-12-31"
+ },
+ "b2b3c9d01850e52e": {
+  "s": "estadao-brasil",
+  "t": "apartamento brasileira encontrada italia morta",
+  "d": "2026-12-31"
+ },
+ "b7b951618dd7bcf8": {
+  "s": "estadao-brasil",
+  "t": "amazonas caminhoneiros carona gravida mulher parana resgatada ter trilha viajado",
+  "d": "2026-12-31"
+ },
+ "b783bab4f0aec24c": {
+  "s": "bbc-technology",
+  "t": "647m australian cost cyber-attack giant supermarket woolworths",
+  "d": "2026-12-31"
  }
 }
