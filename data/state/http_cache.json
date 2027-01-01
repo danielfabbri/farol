@@ -28,7 +28,7 @@
   "last_modified": "Wed, 25 Nov 2026 17:10:27 GMT"
  },
  "google-deepmind": {
-  "etag": "\"as0w0A\"",
+  "etag": "\"k-3qzw\"",
   "last_modified": null
  },
  "nvidia-blog": {
@@ -44,48 +44,48 @@
   "last_modified": "Fri, 01 Jan 2027 10:00:04 GMT"
  },
  "ars-technica-ai": {
-  "etag": "\"631d21a17456d3cb6d2d6f90fac81fc2\"",
-  "last_modified": "Fri, 01 Jan 2027 16:21:15 GMT"
+  "etag": "\"ee7749b7b97322446b1d2d2ea37b68bf\"",
+  "last_modified": "Fri, 01 Jan 2027 19:01:50 GMT"
  },
  "ars-technica-tech": {
-  "etag": "\"631d21a17456d3cb6d2d6f90fac81fc2\"",
-  "last_modified": "Fri, 01 Jan 2027 16:21:15 GMT"
+  "etag": "\"ee7749b7b97322446b1d2d2ea37b68bf\"",
+  "last_modified": "Fri, 01 Jan 2027 19:01:50 GMT"
  },
  "techcrunch-ai": {
-  "etag": "W/\"5b1c1f73ec0bb596d3455fe918475e38\"",
-  "last_modified": "Fri, 01 Jan 2027 07:20:52 GMT"
+  "etag": "W/\"411a0030027c01805cf835d339a521ef\"",
+  "last_modified": "Fri, 01 Jan 2027 18:00:14 GMT"
  },
  "agenciabrasil-geral": {
-  "etag": "\"1798820557-1\"",
-  "last_modified": "Fri, 01 Jan 2027 16:22:37 GMT"
+  "etag": "\"1798846552-1\"",
+  "last_modified": "Fri, 01 Jan 2027 23:35:52 GMT"
  },
  "agenciabrasil-politica": {
-  "etag": "\"1798820516-1\"",
-  "last_modified": "Fri, 01 Jan 2027 16:21:56 GMT"
+  "etag": "\"1798846564-1\"",
+  "last_modified": "Fri, 01 Jan 2027 23:36:04 GMT"
  },
  "poder360": {
   "etag": "\"69f1beada5af14d66c0ed5150198080b-gzip\"",
   "last_modified": "Thu, 31 Dec 2026 23:00:46 GMT"
  },
  "agenciabrasil-economia": {
-  "etag": "\"1798820533-1\"",
-  "last_modified": "Fri, 01 Jan 2027 16:22:13 GMT"
+  "etag": "\"1798846574-1\"",
+  "last_modified": "Fri, 01 Jan 2027 23:36:14 GMT"
  },
  "infomoney": {
-  "etag": "W/\"e0fdcdf2251366941fd9fb3bd2edaabc\"",
-  "last_modified": "Fri, 01 Jan 2027 00:21:14 GMT"
+  "etag": "W/\"606eaa4a0ce7973b29a7c0d1e06f2f74\"",
+  "last_modified": "Fri, 01 Jan 2027 23:42:30 GMT"
  },
  "agenciabrasil-internacional": {
-  "etag": "\"1798820550-1\"",
-  "last_modified": "Fri, 01 Jan 2027 16:22:30 GMT"
+  "etag": "\"1798846568-1\"",
+  "last_modified": "Fri, 01 Jan 2027 23:36:08 GMT"
  },
  "cartacapital": {
   "etag": "\"129cfe7399a3710a6ae612c736327ab7-gzip\"",
   "last_modified": "Thu, 31 Dec 2026 16:12:42 GMT"
  },
  "moneytimes": {
-  "etag": "\"e79e63db0b8c66262b00fef6cada84fa\"",
-  "last_modified": "Thu, 31 Dec 2026 15:07:10 GMT"
+  "etag": "\"5d643b58a3861d5c560ab83f79f82f67\"",
+  "last_modified": "Fri, 01 Jan 2027 15:37:01 GMT"
  },
  "g1-educacao": {
   "etag": "W/\"92cb16a8e0131ea869b1085eb47e81a76a653049\"",
@@ -96,7 +96,7 @@
   "last_modified": "Fri, 01 Jan 2027 09:03:19 GMT"
  },
  "the-verge": {
-  "etag": "W/\"1313210c104c79b902873f7f313bacf9\"",
+  "etag": "W/\"1d7453c563cae0aaafeeecf3bb82e1e0\"",
   "last_modified": null
  },
  "wired-ai": {
@@ -112,8 +112,8 @@
   "last_modified": "Thu, 31 Dec 2026 18:11:25 GMT"
  },
  "veja": {
-  "etag": "W/\"eae77f33b372d6c827fe814730941caf\"",
-  "last_modified": "Fri, 01 Jan 2027 16:45:35 GMT"
+  "etag": "W/\"27a282df69385170c061124e7669400c\"",
+  "last_modified": "Fri, 01 Jan 2027 23:41:37 GMT"
  },
  "exame": {
   "etag": null,
@@ -124,20 +124,20 @@
   "last_modified": "Fri, 01 Jan 2027 08:02:06 GMT"
  },
  "olhar-digital": {
-  "etag": "W/\"5777600986b2628517748d41d99d8fd2\"",
-  "last_modified": "Fri, 01 Jan 2027 16:23:45 GMT"
+  "etag": "W/\"3a0ef2516d73198f489e9c92b747bb00\"",
+  "last_modified": "Fri, 01 Jan 2027 21:31:50 GMT"
  },
  "g1-politica": {
-  "etag": "W/\"fe91862fc9f33ac219a8349d69755b4d7dcdfd0c\"",
+  "etag": "W/\"1667c211badd79f97d162cb946531af4b69f8f3b\"",
   "last_modified": null
  },
  "camara-noticias": {
-  "etag": "W/\"12223-th09ungc9m34qB5o/hWj7LyZ/H4\"",
+  "etag": "W/\"12223-8pqhhdZLjtPWAMhEhLxub4sVRaU\"",
   "last_modified": null
  },
  "estadao-politica": {
-  "etag": "W/\"1fc48-jIJKkPlIzGdOBhhT56kVJMk7GXE\"",
-  "last_modified": "Fri, 01 Jan 2027 16:43:52 GMT"
+  "etag": "W/\"240de-ahWNng+/a6g9elOdN/b92D3axak\"",
+  "last_modified": "Fri, 01 Jan 2027 23:26:20 GMT"
  },
  "cnn-brasil": {
   "etag": "W/\"02b0c5e744d7e52994edecdc5793847d\"",
@@ -152,12 +152,12 @@
   "last_modified": null
  },
  "folha-mundo": {
-  "etag": "W/\"dbe396-1fbc1-664049db81e40\"",
-  "last_modified": "Fri, 01 Jan 2027 16:27:29 GMT"
+  "etag": "W/\"fbc79b-1f917-6640ab8ca9a40\"",
+  "last_modified": "Fri, 01 Jan 2027 23:44:33 GMT"
  },
  "folha-saude": {
-  "etag": "W/\"fbb47f-1eb8f-6640419b1e680\"",
-  "last_modified": "Fri, 01 Jan 2027 15:50:34 GMT"
+  "etag": "W/\"fb9003-1eb4f-6640ac375ed00\"",
+  "last_modified": "Fri, 01 Jan 2027 23:47:32 GMT"
  },
  "spacenews": {
   "etag": "W/\"7d8bf45b6638b4093d10f07018847ebd\"",
@@ -176,12 +176,12 @@
   "last_modified": "Fri, 01 Jan 2027 09:31:58 GMT"
  },
  "techcrunch-robotics": {
-  "etag": "W/\"5b1c1f73ec0bb596d3455fe918475e38\"",
-  "last_modified": "Fri, 01 Jan 2027 07:20:52 GMT"
+  "etag": "W/\"411a0030027c01805cf835d339a521ef\"",
+  "last_modified": "Fri, 01 Jan 2027 18:00:14 GMT"
  },
  "ars-technica-space": {
-  "etag": "\"631d21a17456d3cb6d2d6f90fac81fc2\"",
-  "last_modified": "Fri, 01 Jan 2027 16:21:15 GMT"
+  "etag": "\"ee7749b7b97322446b1d2d2ea37b68bf\"",
+  "last_modified": "Fri, 01 Jan 2027 19:01:50 GMT"
  },
  "spaceflight-now": {
   "etag": "W/\"abb3377982dc8f348d3c9af56f648f0d\"",
@@ -200,16 +200,16 @@
   "last_modified": null
  },
  "g1-economia": {
-  "etag": "W/\"31f55fd1982cf8797f65cb8fd813ec33a5fda770\"",
+  "etag": "W/\"7db972bf1b612b2381dc2a18aa28b706b9df5966\"",
   "last_modified": null
  },
  "nasa-news": {
-  "etag": "W/\"f648fc04e93e3a09c8da45fce9709094\"",
-  "last_modified": "Fri, 01 Jan 2027 14:40:08 GMT"
+  "etag": "W/\"45fc7e893a0edc718a222915ea247014\"",
+  "last_modified": "Fri, 01 Jan 2027 21:40:10 GMT"
  },
  "folha-poder": {
-  "etag": "W/\"fbd205-1f43e-66404a68a6b40\"",
-  "last_modified": "Fri, 01 Jan 2027 16:29:57 GMT"
+  "etag": "W/\"fbc808-1f367-66409853b4040\"",
+  "last_modified": "Fri, 01 Jan 2027 22:18:33 GMT"
  },
  "arxiv-cs-ai": {
   "etag": "30aa23a8d387a2295df3c290292171a77be36bc2613e031eec3a299ac7b2bb3d",
@@ -220,8 +220,8 @@
   "last_modified": null
  },
  "universe-today": {
-  "etag": "W/\"6b37cbf0-29faa\"",
-  "last_modified": "Fri, 01 Jan 2027 15:53:20 GMT"
+  "etag": "W/\"6b3818ff-29cd0\"",
+  "last_modified": "Fri, 01 Jan 2027 21:22:07 GMT"
  },
  "arxiv-cs-ro": {
   "etag": "00e18e47b401ec34686fe92bdc3555602c6c48ca4bd336d50abd973dd894053d",
@@ -248,7 +248,7 @@
   "last_modified": "Mon, 28 Dec 2026 09:02:51 GMT"
  },
  "g1-principal": {
-  "etag": "W/\"95db499c6dddffb4868a6cd814dd5334ee28259c\"",
+  "etag": "W/\"aa31757f321bef0fbdcd6075469fb04e576ef96a\"",
   "last_modified": null
  },
  "g1-tecnologia": {
@@ -260,16 +260,16 @@
   "last_modified": "Fri, 01 Jan 2027 14:13:28 GMT"
  },
  "estadao-economia": {
-  "etag": "W/\"1f066-J4L4riexgV9yaVM8m/+9HRpvzc4\"",
-  "last_modified": "Fri, 01 Jan 2027 16:38:26 GMT"
+  "etag": "W/\"21b1e-Edy3QIw5mb+OE+baHdeNaYjveEg\"",
+  "last_modified": "Fri, 01 Jan 2027 23:47:39 GMT"
  },
  "estadao-internacional": {
   "etag": "W/\"23567-rqd2kO/hviaIh/d2bQYqRJHqLJ0\"",
   "last_modified": "Fri, 01 Jan 2027 16:22:36 GMT"
  },
  "estadao-brasil": {
-  "etag": "W/\"24d9c-2biURmvbclSBMI9xWbG7XfTGC90\"",
-  "last_modified": "Fri, 01 Jan 2027 16:23:40 GMT"
+  "etag": "W/\"2b465-Kwmt74hadKp0ZxDstn9UZXAhu5w\"",
+  "last_modified": "Fri, 01 Jan 2027 23:39:08 GMT"
  },
  "bbc-technology": {
   "etag": null,
